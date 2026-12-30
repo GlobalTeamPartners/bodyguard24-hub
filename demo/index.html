@@ -3,1349 +3,1339 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>BODYGUARD24 — Личная охрана 6 разряда и аренда VIP и бронированных авто с водителем в Москве 24/7</title>
-  <meta name="description" content="Служба личной охраны и представительского автопарка в Москве: подача телохранителя 6 разряда за 60 минут, Mercedes-Maybach, S-Class W223, G63 AMG, бронеавтомобили и VIP-протокол Внуково-3. Работаем по NDA 24/7." />
+  <title>BODYGUARD24 — Личная охрана 6 разряда, бронеавтомобили и VIP-кортежи в Москве 24/7</title>
+  <meta name="description" content="Служба личной охраны и представительского автопарка в Москве: подача телохранителя 6 разряда за 60 минут, Mercedes-Maybach, S-Class W223, G63 AMG, бронеавтомобили Бр4/VR7 и VIP-протокол Внуково-3." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": ["AutoRental", "LocalBusiness"],
-    "name": "BODYGUARD24 (ООО «БОДИГАРД-АВТО»)",
-    "taxID": "9713021634",
-    "telephone": "+7-495-295-04-88",
-    "priceRange": "2500₽ - 18000₽",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "ул. Софьи Ковалевской, д. 20",
-      "addressLocality": "Москва",
-      "postalCode": "127247",
-      "addressCountry": "RU"
-    },
-    "areaServed": ["Москва", "Московская область"]
-  }
-  </script>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Manrope:wght@300;400;500;600;700;800&family=Unbounded:wght@600;700;800&display=swap" rel="stylesheet" />
   <style>
+    /* ═══════════════════════════════════════════════════════════════
+       BODYGUARD24 2.0 — Global Plus Cinematic Scroll Engine v2.0
+       6-Screen 3D Stage · Scroll-Scrubbed Canvas · Tactical Brass UI
+    ═══════════════════════════════════════════════════════════════ */
     :root {
-      --bg-obsidian: #090D13;
-      --bg-surface: #111823;
-      --bg-elevated: #182231;
-      --bg-card-stage: #0D131C;
-      --brass: #C9A565;
-      --brass-bright: #E2C285;
-      --brass-soft: rgba(201, 165, 101, 0.13);
-      --brass-border: rgba(201, 165, 101, 0.36);
-      --ink-primary: #F1F4F8;
-      --ink-secondary: #C0CCD9;
-      --ink-muted: #8292A6;
+      --bg: #070A0F;
+      --brass: #CCA662;
+      --brass-bright: #E8C788;
+      --brass-dim: rgba(204, 166, 98, 0.36);
+      --brass-glow: rgba(204, 166, 98, 0.22);
       --emerald: #2CC185;
-      --emerald-soft: rgba(44, 193, 133, 0.14);
-      --border-subtle: rgba(241, 244, 248, 0.09);
-      --radius-outer: 18px;
-      --radius-inner: 10px;
-      --radius-ctrl: 8px;
-      --font-main: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-      --font-num: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+      --white: #F4F7FB;
+      --text: #DCE3ED;
+      --text-dim: #8D9CB0;
+      --card-bg: rgba(9, 13, 20, 0.72);
+      --card-solid: rgba(14, 20, 30, 0.90);
+      --nav-bg: rgba(7, 10, 15, 0.88);
+      --hairline: rgba(244, 247, 251, 0.11);
+      --font-display: 'Unbounded', sans-serif;
+      --font-body: 'Manrope', sans-serif;
+      --font-num: 'JetBrains Mono', monospace;
+
+      --ts:
+        1px  1px 0 rgba(0,0,0,0.95),
+       -1px -1px 0 rgba(0,0,0,0.95),
+        1px -1px 0 rgba(0,0,0,0.95),
+       -1px  1px 0 rgba(0,0,0,0.95),
+        0    0  14px rgba(0,0,0,0.92),
+        0    0  32px rgba(0,0,0,0.82);
     }
 
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html {
       scroll-behavior: smooth;
+      scroll-snap-type: y proximity;
+      font-size: 16px;
       overflow-x: clip;
       -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
     }
     body {
-      font-family: var(--font-main);
-      background-color: var(--bg-obsidian);
-      background-image:
-        radial-gradient(ellipse 70% 45% at 18% 0%, rgba(201, 165, 101, 0.10), transparent 70%),
-        radial-gradient(ellipse 55% 40% at 85% 10%, rgba(56, 118, 196, 0.07), transparent 70%);
-      color: var(--ink-primary);
-      line-height: 1.58;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font-body);
       overflow-x: clip;
-      padding-bottom: 76px;
+      padding-bottom: 64px;
     }
-
-    h1, h2, h3, h4 { text-wrap: balance; }
-    p, li { text-wrap: pretty; }
-    .num { font-family: var(--font-num); font-variant-numeric: tabular-nums; }
-    a { color: inherit; text-decoration: none; }
+    a { text-decoration: none; color: inherit; }
     button, input, select { font-family: inherit; color: inherit; }
-    :focus-visible { outline: 2px solid var(--brass); outline-offset: 2px; }
+    .num { font-family: var(--font-num); font-variant-numeric: tabular-nums; }
 
-    .wrap {
-      max-width: 1260px;
-      margin: 0 auto;
-      padding: 0 20px;
+    /* ── CINEMATIC FIXED CANVAS & FILM GRAIN ── */
+    #gl-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+      pointer-events: none;
     }
+    .grain-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 2;
+      pointer-events: none;
+      opacity: 0.26;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.88' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.05'/%3E%3C/svg%3E");
+    }
+    .anamorphic-bar-top, .anamorphic-bar-bot {
+      position: fixed;
+      left: 0;
+      width: 100%;
+      height: 10px;
+      background: #030508;
+      z-index: 80;
+      pointer-events: none;
+    }
+    .anamorphic-bar-top { top: 0; }
+    .anamorphic-bar-bot { bottom: 0; }
 
-    /* Audit Overlay Annotations (toggled via Demo Bar) */
-    .upgrade-note {
-      display: none;
-      margin-bottom: 12px;
-      padding: 8px 13px;
-      border-radius: var(--radius-ctrl);
-      background: rgba(44, 193, 133, 0.13);
-      border: 1px solid rgba(44, 193, 133, 0.42);
-      color: #6CE8B4;
-      font-size: 0.78rem;
-      font-weight: 700;
-    }
-    body.show-upgrades .upgrade-note {
-      display: inline-flex;
+    /* ── CINEMATIC PRELOADER ── */
+    #loader {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background: #06090E;
+      display: flex;
       align-items: center;
-      gap: 7px;
+      justify-content: center;
+      flex-direction: column;
+      transition-property: opacity;
+      transition-duration: 700ms;
+    }
+    .loader-inner {
+      text-align: center;
+      width: min(440px, 88vw);
+    }
+    .loader-logo {
+      font-family: var(--font-display);
+      font-size: clamp(1.7rem, 5vw, 2.6rem);
+      font-weight: 800;
+      color: var(--brass-bright);
+      letter-spacing: 0.12em;
+      margin-bottom: 8px;
+    }
+    .loader-tagline {
+      font-size: 0.76rem;
+      color: var(--text-dim);
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      margin-bottom: 24px;
+    }
+    .loader-bar-wrap {
+      width: 100%;
+      height: 2px;
+      background: rgba(204, 166, 98, 0.18);
+      overflow: hidden;
+      margin-bottom: 10px;
+    }
+    #progress-bar {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--brass), var(--brass-bright));
+      box-shadow: 0 0 16px var(--brass);
+      transition-property: width;
+      transition-duration: 180ms;
+    }
+    .loader-meta {
+      font-family: var(--font-num);
+      font-size: 0.72rem;
+      letter-spacing: 0.22em;
+      color: var(--text-dim);
     }
 
-    /* Header */
-    .site-header {
-      position: sticky;
-      top: 0;
-      z-index: 95;
-      background: rgba(9, 13, 19, 0.9);
+    /* ── FIXED CINEMA NAVBAR ── */
+    .navbar {
+      position: fixed;
+      top: 10px;
+      left: 0;
+      width: 100%;
+      height: 64px;
+      padding: 0 clamp(16px, 4vw, 48px);
+      background: var(--nav-bg);
       backdrop-filter: blur(16px);
-      border-bottom: 1px solid var(--border-subtle);
-    }
-    .header-inner {
-      max-width: 1260px;
-      margin: 0 auto;
-      padding: 12px 20px;
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--brass-dim);
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 14px;
-      flex-wrap: wrap;
+      gap: 12px;
+      z-index: 100;
     }
-    .logo-mark {
+    .nav-brand {
       display: flex;
       align-items: center;
-      gap: 12px;
+      gap: 11px;
     }
-    .shield-svg {
-      width: 40px;
-      height: 40px;
-      border-radius: 10px;
-      background: linear-gradient(145deg, #1E2A3C, #101722);
-      border: 1px solid var(--brass-border);
+    .brand-shield {
+      width: 36px;
+      height: 36px;
       display: grid;
       place-items: center;
-      flex-shrink: 0;
+      border: 1px solid var(--brass-dim);
+      background: rgba(204, 166, 98, 0.08);
+      clip-path: polygon(0 0, calc(100% - 7px) 0, 100% 7px, 100% 100%, 0 100%);
     }
-    .logo-text {
+    .nav-name {
+      font-family: var(--font-display);
+      font-size: 0.96rem;
       font-weight: 800;
-      font-size: 1.02rem;
-      letter-spacing: 0.02em;
+      letter-spacing: 0.08em;
+      color: var(--white);
     }
-    .logo-sub {
-      font-size: 0.72rem;
-      color: var(--ink-muted);
+    .nav-sub {
       display: block;
+      font-size: 0.66rem;
+      color: var(--text-dim);
+      letter-spacing: 0.06em;
     }
-
-    .primary-nav {
+    .nav-links {
       display: flex;
-      align-items: center;
-      gap: 4px;
-      flex-wrap: wrap;
+      gap: 22px;
+      list-style: none;
     }
     .nav-link {
-      padding: 8px 11px;
-      min-height: 40px;
-      display: inline-flex;
-      align-items: center;
-      border-radius: var(--radius-ctrl);
-      font-size: 0.83rem;
-      font-weight: 600;
-      color: var(--ink-secondary);
-      transition-property: background-color, color;
-      transition-duration: 150ms;
-      transition-timing-function: ease-out;
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text-dim);
+      position: relative;
+      padding: 6px 0;
+      transition-property: color;
+      transition-duration: 200ms;
     }
-    .nav-link:hover {
-      background-color: rgba(241, 244, 248, 0.06);
-      color: var(--ink-primary);
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background: var(--brass);
+      transition-property: width;
+      transition-duration: 260ms;
     }
+    .nav-link:hover, .nav-link.active { color: var(--brass-bright); }
+    .nav-link:hover::after, .nav-link.active::after { width: 100%; }
 
-    .header-controls {
+    .nav-right {
       display: flex;
       align-items: center;
       gap: 10px;
-      flex-wrap: wrap;
     }
-    .lang-switch {
+    .lang-box {
       display: inline-flex;
-      background: var(--bg-surface);
-      border: 1px solid var(--border-subtle);
-      border-radius: var(--radius-ctrl);
-      padding: 3px;
+      border: 1px solid var(--hairline);
+      background: rgba(0, 0, 0, 0.45);
+      padding: 2px;
+      border-radius: 6px;
     }
     .lang-btn {
-      padding: 5px 9px;
-      min-height: 34px;
       border: none;
       background: transparent;
-      border-radius: 6px;
-      font-size: 0.75rem;
+      padding: 4px 8px;
+      font-size: 0.72rem;
       font-weight: 700;
-      color: var(--ink-muted);
+      color: var(--text-dim);
       cursor: pointer;
-      transition-property: background-color, color;
-      transition-duration: 150ms;
+      border-radius: 4px;
     }
     .lang-btn.active {
-      background-color: var(--bg-elevated);
+      background: rgba(204, 166, 98, 0.22);
       color: var(--brass-bright);
     }
-    .phone-link {
-      font-family: var(--font-num);
-      font-weight: 700;
-      font-size: 0.86rem;
-      color: var(--ink-primary);
-      padding: 8px 10px;
+
+    .btn-tactical {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
       min-height: 42px;
-      display: inline-flex;
-      align-items: center;
-    }
-
-    .btn-primary {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      min-height: 44px;
-      padding: 10px 18px;
-      border-radius: var(--radius-ctrl);
-      background-color: var(--brass);
-      border: 1px solid var(--brass-bright);
-      color: #090D13;
+      padding: 9px 20px;
+      background: var(--brass);
+      color: #070A0F;
       font-weight: 800;
-      font-size: 0.85rem;
+      font-size: 0.78rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      border: none;
       cursor: pointer;
-      transition-property: transform, background-color, box-shadow;
-      transition-duration: 150ms;
-      transition-timing-function: ease-out;
+      clip-path: polygon(0 0, calc(100% - 9px) 0, 100% 9px, 100% 100%, 0 100%);
+      transition-property: background-color, transform, box-shadow;
+      transition-duration: 160ms;
     }
-    .btn-primary:hover {
-      background-color: var(--brass-bright);
-      box-shadow: 0 8px 24px rgba(201, 165, 101, 0.24);
+    .btn-tactical:hover {
+      background: var(--brass-bright);
+      box-shadow: 0 0 24px var(--brass-glow);
     }
-    .btn-primary:active { transform: scale(0.97); }
+    .btn-tactical:active { transform: scale(0.97); }
 
-    .btn-secondary {
+    .btn-outline-tac {
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 8px;
-      min-height: 44px;
-      padding: 10px 16px;
-      border-radius: var(--radius-ctrl);
-      background-color: rgba(241, 244, 248, 0.05);
-      border: 1px solid var(--border-subtle);
-      color: var(--ink-primary);
+      min-height: 42px;
+      padding: 9px 18px;
+      background: rgba(9, 13, 20, 0.65);
+      color: var(--white);
       font-weight: 700;
-      font-size: 0.84rem;
+      font-size: 0.78rem;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      border: 1px solid var(--brass-dim);
       cursor: pointer;
-      transition-property: transform, background-color, border-color;
-      transition-duration: 150ms;
+      clip-path: polygon(0 0, calc(100% - 9px) 0, 100% 9px, 100% 100%, 0 100%);
+      transition-property: background-color, border-color;
+      transition-duration: 160ms;
     }
-    .btn-secondary:hover {
-      background-color: rgba(241, 244, 248, 0.09);
-      border-color: var(--brass-border);
+    .btn-outline-tac:hover {
+      background: rgba(204, 166, 98, 0.14);
+      border-color: var(--brass-bright);
     }
-    .btn-secondary:active { transform: scale(0.97); }
 
-    /* Hero Section */
-    .hero-sec {
-      padding: 46px 0 44px;
-      border-bottom: 1px solid var(--border-subtle);
+    /* ── RIGHT-SIDE CINEMA CHAPTER RAIL ── */
+    .chapter-rail {
+      position: fixed;
+      right: 18px;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 90;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
     }
-    .hero-layout {
+    .rail-dot {
+      width: 30px;
+      height: 30px;
+      border: 1px solid rgba(244, 247, 251, 0.16);
+      background: rgba(7, 10, 15, 0.68);
+      color: var(--text-dim);
+      font-family: var(--font-num);
+      font-size: 0.68rem;
       display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      gap: 30px;
-      align-items: center;
+      place-items: center;
+      cursor: pointer;
+      clip-path: polygon(0 0, calc(100% - 5px) 0, 100% 5px, 100% 100%, 0 100%);
+      transition-property: border-color, color, background-color, transform;
+      transition-duration: 200ms;
     }
-    .live-sla-badge {
+    .rail-dot.active {
+      border-color: var(--brass-bright);
+      background: rgba(204, 166, 98, 0.22);
+      color: var(--brass-bright);
+      transform: scale(1.1);
+    }
+
+    /* ── STAGE & 6 CINEMATIC PAGES ── */
+    #ui-layer { position: relative; z-index: 10; }
+    .page {
+      position: relative;
+      min-height: 100vh;
+      scroll-snap-align: start;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 96px clamp(20px, 6vw, 88px) 64px;
+      opacity: 0.22;
+      transition-property: opacity;
+      transition-duration: 650ms;
+    }
+    .page.is-active { opacity: 1; }
+
+    .reveal-3d {
+      opacity: 0;
+      transform: translateY(34px) scale(0.985);
+      transition-property: opacity, transform;
+      transition-duration: 720ms;
+      transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .page.is-active .reveal-3d { opacity: 1; transform: translateY(0) scale(1); }
+    .page.is-active .reveal-3d:nth-child(1) { transition-delay: 0.05s; }
+    .page.is-active .reveal-3d:nth-child(2) { transition-delay: 0.14s; }
+    .page.is-active .reveal-3d:nth-child(3) { transition-delay: 0.23s; }
+    .page.is-active .reveal-3d:nth-child(4) { transition-delay: 0.32s; }
+
+    .scene-inner {
+      max-width: 1200px;
+      width: 100%;
+      margin: 0 auto;
+    }
+
+    .scene-eyebrow {
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      padding: 6px 13px;
-      border-radius: 999px;
-      background: var(--emerald-soft);
-      border: 1px solid rgba(44, 193, 133, 0.35);
-      color: #6CE8B4;
-      font-size: 0.77rem;
-      font-weight: 700;
-      margin-bottom: 16px;
+      font-family: var(--font-num);
+      font-size: 0.72rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--brass-bright);
+      background: rgba(7, 10, 15, 0.76);
+      border: 1px solid var(--brass-dim);
+      padding: 6px 14px;
+      clip-path: polygon(0 0, calc(100% - 8px) 0, 100% 8px, 100% 100%, 0 100%);
+      margin-bottom: 18px;
     }
-    .dot-live {
+    .pulse-green {
       width: 8px;
       height: 8px;
       border-radius: 50%;
       background: var(--emerald);
-      box-shadow: 0 0 0 4px rgba(44, 193, 133, 0.2);
+      box-shadow: 0 0 0 4px rgba(44, 193, 133, 0.22);
     }
-    .hero-sec h1 {
-      font-size: clamp(1.85rem, 3.3vw, 2.85rem);
+
+    .hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(2.1rem, 5.2vw, 4.4rem);
       font-weight: 800;
-      line-height: 1.15;
-      letter-spacing: -0.025em;
-      margin-bottom: 16px;
+      line-height: 1.04;
+      letter-spacing: -0.02em;
+      color: var(--white);
+      text-shadow: var(--ts);
+      max-width: 16ch;
+      margin-bottom: 18px;
     }
-    .hero-desc {
-      font-size: 1rem;
-      color: var(--ink-secondary);
-      max-width: 60ch;
-      margin-bottom: 22px;
+    .hero-title .accent { color: var(--brass-bright); text-shadow: none; }
+
+    .scene-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.45rem, 3vw, 2.35rem);
+      font-weight: 800;
+      line-height: 1.14;
+      color: var(--white);
+      text-shadow: var(--ts);
+      margin-bottom: 10px;
     }
-    .hero-cta-row {
-      display: flex;
-      gap: 12px;
-      flex-wrap: wrap;
+    .scene-desc {
+      font-size: clamp(0.92rem, 1.4vw, 1.04rem);
+      color: var(--text);
+      text-shadow: var(--ts);
+      max-width: 58ch;
       margin-bottom: 26px;
     }
-    .trust-metrics {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 10px;
-      padding-top: 18px;
-      border-top: 1px solid var(--border-subtle);
-    }
-    .tm-item {
-      background: rgba(17, 24, 35, 0.7);
-      border: 1px solid var(--border-subtle);
-      border-radius: var(--radius-inner);
-      padding: 11px 12px;
-    }
-    .tm-val {
-      font-family: var(--font-num);
-      font-variant-numeric: tabular-nums;
-      font-size: 1.08rem;
-      font-weight: 700;
-      color: var(--brass-bright);
-    }
-    .tm-lbl {
-      font-size: 0.74rem;
-      color: var(--ink-muted);
-      margin-top: 2px;
-    }
 
-    /* Right Hero Express Dispatch Card */
-    .express-card {
-      background: var(--bg-surface);
-      border: 1px solid var(--brass-border);
-      border-radius: var(--radius-outer);
-      padding: 20px;
-      box-shadow: 0 24px 56px rgba(0, 0, 0, 0.45);
-    }
-    .express-car-preview {
-      background: radial-gradient(ellipse at 50% 60%, rgba(201, 165, 101, 0.16), var(--bg-card-stage) 72%);
-      border: 1px solid var(--border-subtle);
-      border-radius: var(--radius-inner);
-      height: 175px;
+    .hero-facts {
       display: flex;
       align-items: center;
-      justify-content: center;
-      padding: 12px;
-      margin-bottom: 14px;
-      position: relative;
-      overflow: hidden;
+      flex-wrap: wrap;
+      gap: 22px;
+      margin-top: 32px;
+      padding: 16px 22px;
+      background: rgba(7, 10, 15, 0.72);
+      border-left: 3px solid var(--brass);
+      backdrop-filter: blur(10px);
+      max-width: 720px;
     }
-    .express-car-preview img {
-      max-height: 150px;
-      max-width: 92%;
-      object-fit: contain;
-    }
-    .express-tag {
-      position: absolute;
-      top: 10px;
-      left: 10px;
-      background: rgba(9, 13, 19, 0.85);
-      border: 1px solid var(--brass-border);
+    .fact-num {
+      font-family: var(--font-display);
+      font-size: clamp(1.2rem, 2.2vw, 1.65rem);
       color: var(--brass-bright);
-      padding: 4px 9px;
-      border-radius: 6px;
-      font-size: 0.72rem;
-      font-weight: 700;
-    }
-    .field-row { margin-bottom: 11px; }
-    .field-row label {
       display: block;
-      font-size: 0.74rem;
-      font-weight: 600;
-      color: var(--ink-muted);
-      margin-bottom: 4px;
+      line-height: 1.1;
     }
-    .ctrl-input {
-      width: 100%;
-      min-height: 42px;
-      background: var(--bg-obsidian);
-      border: 1px solid var(--border-subtle);
-      border-radius: var(--radius-ctrl);
-      padding: 9px 12px;
-      font-size: 0.84rem;
-      color: var(--ink-primary);
+    .fact-lbl {
+      font-size: 0.72rem;
+      color: var(--text-dim);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
     }
 
-    /* Generic Section */
-    .sec {
-      padding: 54px 0;
-      border-bottom: 1px solid var(--border-subtle);
-    }
-    .sec-header {
+    .scroll-cue {
+      position: absolute;
+      bottom: 26px;
+      left: 50%;
+      transform: translateX(-50%);
       display: flex;
-      justify-content: space-between;
-      align-items: flex-end;
-      gap: 20px;
-      margin-bottom: 24px;
-      flex-wrap: wrap;
-    }
-    .sec-header h2 {
-      font-size: clamp(1.45rem, 2.4vw, 2.05rem);
-      font-weight: 800;
-      letter-spacing: -0.02em;
-    }
-    .sec-lead {
-      font-size: 0.92rem;
-      color: var(--ink-muted);
-      max-width: 64ch;
-      margin-top: 6px;
-    }
-
-    /* Filter & Security Mode Toolbar */
-    .fleet-toolbar {
-      display: flex;
-      justify-content: space-between;
+      flex-direction: column;
       align-items: center;
-      gap: 14px;
-      flex-wrap: wrap;
-      margin-bottom: 22px;
-      padding: 14px;
-      background: var(--bg-surface);
-      border: 1px solid var(--border-subtle);
-      border-radius: var(--radius-outer);
-    }
-    .pill-group {
-      display: flex;
       gap: 6px;
-      flex-wrap: wrap;
-    }
-    .pill {
-      min-height: 40px;
-      padding: 7px 13px;
-      border-radius: var(--radius-ctrl);
-      border: 1px solid var(--border-subtle);
-      background: transparent;
-      color: var(--ink-secondary);
-      font-size: 0.81rem;
-      font-weight: 700;
-      cursor: pointer;
-      transition-property: background-color, color, border-color;
-      transition-duration: 150ms;
-    }
-    .pill:hover { color: var(--ink-primary); background-color: rgba(241, 244, 248, 0.05); }
-    .pill.active {
-      background-color: var(--brass-soft);
-      border-color: var(--brass);
+      font-family: var(--font-num);
+      font-size: 0.65rem;
+      letter-spacing: 0.24em;
       color: var(--brass-bright);
+      text-shadow: var(--ts);
+    }
+    .scroll-chevron {
+      width: 16px;
+      height: 16px;
+      border-right: 2px solid var(--brass);
+      border-bottom: 2px solid var(--brass);
+      transform: rotate(45deg);
+      animation: pulseDown 1.6s ease-in-out infinite;
+    }
+    @keyframes pulseDown {
+      0%, 100% { transform: rotate(45deg) translate(0, 0); opacity: 0.55; }
+      50% { transform: rotate(45deg) translate(4px, 4px); opacity: 1; }
     }
 
-    .mode-selector {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-    .mode-btn {
-      min-height: 40px;
-      padding: 7px 12px;
-      border-radius: var(--radius-ctrl);
-      border: 1px solid var(--border-subtle);
-      background: var(--bg-obsidian);
-      color: var(--ink-muted);
-      font-size: 0.78rem;
-      font-weight: 700;
-      cursor: pointer;
-      transition-property: background-color, color, border-color;
-      transition-duration: 150ms;
-    }
-    .mode-btn.active {
-      background-color: var(--emerald-soft);
-      border-color: rgba(44, 193, 133, 0.45);
-      color: #6CE8B4;
-    }
-
-    /* Fleet Cards Grid */
-    .fleet-cards {
+    /* ── TACTICAL CARDS (CLIP-PATH CORNERS) ── */
+    .tac-grid-3 {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 18px;
+      gap: 16px;
     }
-    .car-card {
-      background: var(--bg-surface);
-      border: 1px solid var(--border-subtle);
-      border-radius: var(--radius-outer);
-      padding: 16px;
+    .tac-card {
+      background: var(--card-bg);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid var(--brass-dim);
+      padding: 20px;
+      clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 14px, 100% 100%, 0 100%);
       display: flex;
       flex-direction: column;
       justify-content: space-between;
       gap: 14px;
-      transition-property: border-color, transform;
-      transition-duration: 160ms;
+      transition-property: border-color, background-color, transform;
+      transition-duration: 180ms;
     }
-    .car-card:hover {
-      border-color: var(--brass-border);
-      transform: translateY(-2px);
+    .tac-card:hover {
+      border-color: var(--brass-bright);
+      background: var(--card-solid);
+      transform: translateY(-3px);
     }
-    .car-stage {
-      height: 190px;
-      border-radius: var(--radius-inner);
-      background: radial-gradient(ellipse at 50% 62%, rgba(201, 165, 101, 0.13), var(--bg-card-stage) 74%);
+    .tac-card h3 {
+      font-size: 1rem;
+      font-weight: 800;
+      color: var(--white);
+      margin: 6px 0;
+    }
+    .tac-card p { font-size: 0.83rem; color: var(--text-dim); line-height: 1.5; }
+    .tac-tag {
+      display: inline-block;
+      font-family: var(--font-num);
+      font-size: 0.68rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--brass-bright);
+      border: 1px solid rgba(204, 166, 98, 0.3);
+      padding: 3px 8px;
+    }
+
+    /* ── FLEET SHOWROOM CARDS ── */
+    .toolbar-glass {
+      background: var(--card-solid);
+      border: 1px solid var(--hairline);
+      padding: 12px 16px;
+      margin-bottom: 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .filter-btn {
+      background: transparent;
+      border: 1px solid var(--hairline);
+      padding: 7px 12px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--text-dim);
+      cursor: pointer;
+    }
+    .filter-btn.active {
+      background: rgba(204, 166, 98, 0.18);
+      border-color: var(--brass);
+      color: var(--brass-bright);
+    }
+    .mode-pill {
+      background: rgba(0, 0, 0, 0.5);
+      border: 1px solid var(--hairline);
+      padding: 7px 11px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--text-dim);
+      cursor: pointer;
+    }
+    .mode-pill.active {
+      border-color: var(--emerald);
+      background: rgba(44, 193, 133, 0.15);
+      color: #6CE8B4;
+    }
+
+    .car-thumb {
+      height: 155px;
+      background: radial-gradient(ellipse at 50% 65%, rgba(204, 166, 98, 0.18), rgba(5, 8, 13, 0.92) 74%);
       border: 1px solid rgba(255, 255, 255, 0.06);
       display: flex;
       align-items: center;
       justify-content: center;
-      padding: 14px;
+      padding: 10px;
       position: relative;
       overflow: hidden;
     }
-    .car-stage img {
+    .car-thumb img {
       max-width: 94%;
-      max-height: 162px;
+      max-height: 135px;
       object-fit: contain;
-      outline: 1px solid rgba(255, 255, 255, 0.04);
-      outline-offset: -1px;
-    }
-    .car-badge {
-      position: absolute;
-      top: 10px;
-      left: 10px;
-      padding: 4px 8px;
-      border-radius: 6px;
-      font-size: 0.71rem;
-      font-weight: 700;
-      background: rgba(9, 13, 19, 0.84);
-      border: 1px solid var(--border-subtle);
-      color: var(--ink-secondary);
-    }
-    .car-badge.armor {
-      border-color: rgba(201, 165, 101, 0.5);
-      color: var(--brass-bright);
-    }
-    .car-title {
-      font-size: 1.02rem;
-      font-weight: 800;
-      margin-bottom: 4px;
-    }
-    .car-specs {
-      font-size: 0.8rem;
-      color: var(--ink-muted);
-      margin-bottom: 10px;
-    }
-    .car-pricing {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      padding: 10px 12px;
-      background: var(--bg-obsidian);
-      border-radius: var(--radius-inner);
-      border: 1px solid var(--border-subtle);
-      margin-bottom: 12px;
-    }
-    .car-rate {
-      font-family: var(--font-num);
-      font-variant-numeric: tabular-nums;
-      font-size: 1.12rem;
-      font-weight: 800;
-      color: var(--brass-bright);
-    }
-    .car-shift {
-      font-size: 0.75rem;
-      color: var(--ink-muted);
-      font-variant-numeric: tabular-nums;
     }
 
-    /* 6 Protection Service Clusters */
-    .services-grid {
+    /* ── CALCULATOR PANEL ── */
+    .calc-glass {
+      background: var(--card-solid);
+      backdrop-filter: blur(18px);
+      border: 1px solid var(--brass-dim);
+      padding: 24px;
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 18px;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 22px;
+      clip-path: polygon(0 0, calc(100% - 18px) 0, 100% 18px, 100% 100%, 0 100%);
     }
-    .svc-card {
-      background: var(--bg-surface);
-      border: 1px solid var(--border-subtle);
-      border-radius: var(--radius-outer);
-      padding: 22px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 16px;
-    }
-    .svc-card h3 { font-size: 1.05rem; font-weight: 800; margin: 8px 0; }
-    .svc-card p { font-size: 0.85rem; color: var(--ink-secondary); }
-    .svc-foot {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding-top: 12px;
-      border-top: 1px solid var(--border-subtle);
+    .inp-dark {
+      width: 100%;
+      min-height: 42px;
+      background: #06090E;
+      border: 1px solid var(--hairline);
+      padding: 9px 12px;
+      font-size: 0.84rem;
+      color: var(--white);
     }
 
-    /* Shift & Convoy Calculator */
-    .calc-box {
-      background: var(--bg-surface);
-      border: 1px solid var(--brass-border);
-      border-radius: var(--radius-outer);
-      padding: 26px;
-      display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      gap: 26px;
-    }
-    .calc-grid-2 {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 14px;
-    }
-    .check-pills {
-      display: flex;
-      gap: 8px;
-      flex-wrap: wrap;
-      margin-top: 6px;
-    }
-    .check-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      min-height: 40px;
-      padding: 7px 12px;
-      background: var(--bg-obsidian);
-      border: 1px solid var(--border-subtle);
-      border-radius: var(--radius-ctrl);
-      font-size: 0.8rem;
-      cursor: pointer;
-    }
-    .check-pill input { accent-color: var(--brass); width: 16px; height: 16px; }
-    .calc-summary {
-      background: var(--bg-obsidian);
-      border: 1px solid var(--border-subtle);
-      border-radius: var(--radius-inner);
-      padding: 22px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 16px;
-    }
-
-    /* Crew & Legal Trust */
-    .crew-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 18px;
-      margin-bottom: 22px;
-    }
-    .crew-card {
-      background: var(--bg-surface);
-      border: 1px solid var(--border-subtle);
-      border-radius: var(--radius-outer);
-      padding: 20px;
-    }
-    .crew-avatar {
-      width: 48px;
-      height: 48px;
-      border-radius: 12px;
-      background: var(--bg-elevated);
-      border: 1px solid var(--brass-border);
-      display: grid;
-      place-items: center;
-      font-family: var(--font-num);
-      font-weight: 700;
-      color: var(--brass-bright);
-      margin-bottom: 12px;
-    }
-    .legal-bar {
-      background: linear-gradient(135deg, rgba(24, 34, 49, 0.9), rgba(17, 24, 35, 0.95));
-      border: 1px solid var(--border-subtle);
-      border-radius: var(--radius-outer);
-      padding: 22px;
-      display: grid;
-      grid-template-columns: 1.3fr 0.7fr;
-      gap: 20px;
-      align-items: center;
-    }
-
-    /* Modal */
-    .modal-backdrop {
+    /* ── MODAL & FLOATING CO-INVEST BAR ── */
+    .modal-wrap {
       position: fixed;
       inset: 0;
-      z-index: 150;
-      background: rgba(5, 8, 12, 0.82);
-      backdrop-filter: blur(8px);
+      z-index: 200;
+      background: rgba(4, 6, 10, 0.84);
+      backdrop-filter: blur(10px);
       display: none;
       align-items: center;
       justify-content: center;
       padding: 16px;
     }
-    .modal-backdrop.open { display: flex; }
-    .modal-card {
-      background: var(--bg-surface);
-      border: 1px solid var(--brass-border);
-      border-radius: var(--radius-outer);
-      max-width: 480px;
-      width: 100%;
+    .modal-wrap.open { display: flex; }
+    .modal-box {
+      background: #0E141E;
+      border: 1px solid var(--brass);
       padding: 24px;
-      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.65);
+      max-width: 470px;
+      width: 100%;
+      clip-path: polygon(0 0, calc(100% - 16px) 0, 100% 16px, 100% 100%, 0 100%);
     }
 
-    /* Floating Demo Presentation Toolbar */
-    .demo-bar {
+    .demo-hud {
       position: fixed;
-      bottom: 14px;
+      bottom: 16px;
       left: 50%;
       transform: translateX(-50%);
-      z-index: 130;
-      background: rgba(17, 24, 35, 0.94);
-      backdrop-filter: blur(14px);
-      border: 1px solid var(--brass-border);
-      border-radius: 999px;
+      z-index: 120;
+      background: rgba(9, 13, 20, 0.94);
+      border: 1px solid var(--brass);
       padding: 8px 14px;
       display: flex;
       align-items: center;
       gap: 10px;
-      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.6);
-      max-width: calc(100vw - 24px);
       flex-wrap: wrap;
       justify-content: center;
-    }
-    .demo-bar-btn {
-      min-height: 36px;
-      padding: 6px 12px;
-      border-radius: 999px;
-      border: 1px solid var(--border-subtle);
-      background: var(--bg-elevated);
-      color: var(--ink-primary);
-      font-size: 0.76rem;
-      font-weight: 700;
-      cursor: pointer;
-    }
-    .demo-bar-btn.active {
-      background: var(--emerald-soft);
-      border-color: var(--emerald);
-      color: #6CE8B4;
+      max-width: calc(100vw - 24px);
+      box-shadow: 0 14px 40px rgba(0, 0, 0, 0.75);
     }
 
     @media (max-width: 1024px) {
-      .hero-layout, .calc-box, .legal-bar { grid-template-columns: 1fr; }
-      .fleet-cards, .services-grid, .crew-grid { grid-template-columns: repeat(2, 1fr); }
+      .nav-links, .chapter-rail { display: none; }
+      .tac-grid-3 { grid-template-columns: repeat(2, 1fr); }
+      .calc-glass { grid-template-columns: 1fr; }
     }
-    @media (max-width: 680px) {
-      .fleet-cards, .services-grid, .crew-grid, .calc-grid-2 { grid-template-columns: 1fr; }
-      .trust-metrics { grid-template-columns: repeat(2, 1fr); }
-      .demo-bar { border-radius: 16px; bottom: 8px; padding: 8px 10px; }
+    @media (max-width: 660px) {
+      .tac-grid-3 { grid-template-columns: 1fr; }
+      .page { padding: 84px 16px 52px; }
     }
   </style>
 </head>
 <body>
 
-  <!-- Header -->
-  <header class="site-header">
-    <div class="header-inner">
-      <a href="#top" class="logo-mark">
-        <div class="shield-svg" aria-hidden="true">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C9A565" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
-            <path d="M9 12l2 2 4-4"/>
-          </svg>
-        </div>
-        <div>
-          <span class="logo-text">BODYGUARD24</span>
-          <span class="logo-sub" id="i18n-sub">Личная охрана и VIP-автопарк · Москва 24/7</span>
-        </div>
-      </a>
+  <!-- Fixed Scroll-Driven Cinematic Canvas & Film Grain -->
+  <canvas id="gl-canvas"></canvas>
+  <div class="grain-overlay"></div>
+  <div class="anamorphic-bar-top"></div>
+  <div class="anamorphic-bar-bot"></div>
 
-      <nav class="primary-nav" aria-label="Основная навигация">
-        <a href="#fleet" class="nav-link" id="nav-fleet">Автопарк и Бронь</a>
-        <a href="#protection" class="nav-link" id="nav-prot">Личная охрана</a>
-        <a href="#calculator" class="nav-link" id="nav-calc">Калькулятор экипажа</a>
-        <a href="#trust" class="nav-link" id="nav-trust">Экипажи и Лицензии</a>
-        <a href="#contacts" class="nav-link" id="nav-cont">Контакты</a>
-      </nav>
-
-      <div class="header-controls">
-        <div class="lang-switch" role="group" aria-label="Выбор языка">
-          <button type="button" class="lang-btn active" onclick="setLang('ru', this)">RU</button>
-          <button type="button" class="lang-btn" onclick="setLang('en', this)">EN</button>
-          <button type="button" class="lang-btn" onclick="setLang('zh', this)">中文</button>
-        </div>
-        <a href="tel:+74952950488" class="phone-link">+7 (495) 295-04-88</a>
-        <button type="button" class="btn-primary" id="i18n-top-cta" onclick="openBookingModal('Срочный вызов экипажа / охраны (подача 60 мин)', 'от 12 000 ₽')">
-          Срочный выезд · 60 мин
-        </button>
-      </div>
+  <!-- Cinematic Preloader -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">BODYGUARD24</div>
+      <div class="loader-tagline">Безопасность первых лиц не прощает компромиссов</div>
+      <div class="loader-bar-wrap"><div id="progress-bar"></div></div>
+      <div class="loader-meta" id="loader-pct">ИНИЦИАЛИЗАЦИЯ СЦЕН 0%</div>
     </div>
-  </header>
+  </div>
 
-  <main id="top">
-    <!-- Hero -->
-    <section class="hero-sec">
-      <div class="wrap">
-        <div class="upgrade-note">✓ Исправлено в 2.0: Убрана «0 ₽ Корзина» магазина, добавлен переключатель RU/EN/中文 под делегации и экспресс-диспетчер за 30 секунд</div>
-        <div class="hero-layout">
-          <div>
-            <div class="live-sla-badge">
-              <span class="dot-live"></span>
-              <span id="i18n-sla">Дежурная смена в Москве: свободно 6 VIP-бортов и 4 вооруженные группы (6 разряд)</span>
-            </div>
-            <h1 id="i18n-h1">Личная охрана первых лиц и аренда представительских и бронированных авто с водителем</h1>
-            <p class="hero-desc" id="i18n-lead">
-              Оперативная подача вооруженного телохранителя или кортежа сопровождения в любую точку Москвы и во Внуково-3 за 60 минут. Почасовая работа от 1 часа, суточные делегации и долгосрочные контракты строго по NDA.
-            </p>
-            <div class="hero-cta-row">
-              <a href="#calculator" class="btn-primary" id="i18n-hero-btn1">Рассчитать стоимость смены / кортежа</a>
-              <a href="#fleet" class="btn-secondary" id="i18n-hero-btn2">Смотреть автопарк (10 спецбортов)</a>
-            </div>
+  <!-- Top Cinema Navbar -->
+  <nav class="navbar">
+    <a href="#scene-0" class="nav-brand">
+      <div class="brand-shield">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#CCA662" stroke-width="2">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/>
+        </svg>
+      </div>
+      <div>
+        <span class="nav-name">BODYGUARD24</span>
+        <span class="nav-sub" id="i18n-sub">Executive Protection &amp; Armored Fleet · Москва</span>
+      </div>
+    </a>
 
-            <div class="trust-metrics">
-              <div class="tm-item">
-                <div class="tm-val">60 мин</div>
-                <div class="tm-lbl">экстренная подача бойца или борта по Москве</div>
-              </div>
-              <div class="tm-item">
-                <div class="tm-val">6 разряд</div>
-                <div class="tm-lbl">лицензия Росгвардии ЧОП, служебное оружие</div>
-              </div>
-              <div class="tm-item">
-                <div class="tm-val">Бр4 / VR7</div>
-                <div class="tm-lbl">скрытое заводское бронирование спецбортов</div>
-              </div>
-              <div class="tm-item">
-                <div class="tm-val">100% NDA</div>
-                <div class="tm-lbl">защита маршрутов, Б/Н с НДС и ЭДО</div>
-              </div>
-            </div>
-          </div>
+    <ul class="nav-links">
+      <li><a href="#scene-1" class="nav-link">Протоколы охраны</a></li>
+      <li><a href="#scene-2" class="nav-link">Автопарк и Бронь</a></li>
+      <li><a href="#scene-3" class="nav-link">Калькулятор</a></li>
+      <li><a href="#scene-4" class="nav-link">Экипажи и Лицензии</a></li>
+      <li><a href="#scene-5" class="nav-link">Пульт 24/7</a></li>
+    </ul>
 
-          <!-- Express Dispatch Card -->
-          <aside class="express-card" aria-label="Экспресс-заказ экипажа">
-            <div class="express-car-preview">
-              <span class="express-tag">Флагман парка · Подача 24/7</span>
-              <img src="./assets/mersedes-benz-maybach-s-560.png" alt="Аренда Mercedes-Maybach S560 с водителем и охраной в Москве" />
-            </div>
-            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
-              <strong style="font-size:0.96rem;">Экспресс-расчет подачи</strong>
-              <span class="num" id="expOutPrice" style="color:var(--brass-bright); font-weight:800; font-size:1.12rem;">25 000 ₽</span>
-            </div>
+    <div class="nav-right">
+      <div class="lang-box">
+        <button type="button" class="lang-btn active" onclick="setLang('ru', this)">RU</button>
+        <button type="button" class="lang-btn" onclick="setLang('en', this)">EN</button>
+        <button type="button" class="lang-btn" onclick="setLang('zh', this)">中文</button>
+      </div>
+      <button type="button" class="btn-tactical" id="i18n-cta" onclick="openModal('Экстренная подача экипажа / охраны (60 мин)', 'от 12 000 ₽')">
+        Вызов · 60 мин
+      </button>
+    </div>
+  </nav>
 
-            <div class="field-row">
-              <label for="expScenario">Выберите задачу</label>
-              <select id="expScenario" class="ctrl-input" onchange="recalcExpress()">
-                <option value="25000">Mercedes-Maybach / S223 с VIP-водителем (5 ч)</option>
-                <option value="12000">Личный телохранитель 6 разр. на выезд (до 3 ч)</option>
-                <option value="18000">Личная охрана / сопровождение сделки (смена 12 ч)</option>
-                <option value="39000">Бронеавтомобиль Toyota LC Бр4 + водитель-охранник (5 ч)</option>
-                <option value="68000">VIP-Кортеж: Maybach S560 + G63 AMG охраны (5 ч)</option>
-                <option value="42000">Протокол Внуково-3 / Шереметьево VIP с охраной</option>
-              </select>
-            </div>
+  <!-- Right Chapter Rail (6 Cinema Screens) -->
+  <aside class="chapter-rail" aria-label="Сцены сайта">
+    <a href="#scene-0" class="rail-dot active" title="Сцена 01: Прибытие">01</a>
+    <a href="#scene-1" class="rail-dot" title="Сцена 02: Личная охрана">02</a>
+    <a href="#scene-2" class="rail-dot" title="Сцена 03: Бронеавтопарк">03</a>
+    <a href="#scene-3" class="rail-dot" title="Сцена 04: Калькулятор кортежа">04</a>
+    <a href="#scene-4" class="rail-dot" title="Сцена 05: Экипажи и Лицензии">05</a>
+    <a href="#scene-5" class="rail-dot" title="Сцена 06: Дежурный пульт 24/7">06</a>
+  </aside>
 
-            <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px;">
-              <button type="button" class="btn-primary" onclick="triggerExpressModal()">Оформить выезд</button>
-              <a href="https://wa.me/79164958639" target="_blank" rel="noopener" class="btn-secondary">WhatsApp / TG 24/7</a>
-            </div>
-          </aside>
+  <!-- 6-SCREEN CINEMATIC STAGE -->
+  <div id="ui-layer">
+
+    <!-- ═══ SCENE 0: HERO (THE ARRIVAL) ═══ -->
+    <section class="page is-active" data-index="0" id="scene-0">
+      <div class="scene-inner">
+        <div class="scene-eyebrow reveal-3d">
+          <span class="pulse-green"></span>
+          <span id="i18n-badge">ДЕЖУРНАЯ СМЕНА МОСКВА · СВОБОДНО 6 СПЕЦБОРТОВ И 4 ГРУППЫ (6 РАЗРЯД)</span>
         </div>
+        <h1 class="hero-title reveal-3d" id="i18n-h1">
+          МОБИЛЬНАЯ <span class="accent">КРЕПОСТЬ</span> ПЕРВЫХ ЛИЦ
+        </h1>
+        <p class="scene-desc reveal-3d" id="i18n-desc">
+          Вооруженная личная охрана 6 разряда, представительские кортежи Mercedes-Maybach / W223 / G63 AMG и скрытые бронеавтомобили Бр4/VR7. Подача по Москве и у трапа Внуково-3 за 60 минут строго по NDA.
+        </p>
+        <div class="reveal-3d" style="display:flex; gap:14px; flex-wrap:wrap;">
+          <a href="#scene-3" class="btn-tactical" id="i18n-b1">Рассчитать кортеж за 30 сек</a>
+          <a href="#scene-2" class="btn-outline-tac" id="i18n-b2">Шоурум спецбортов (10)</a>
+          <a href="tel:+74952950488" class="btn-outline-tac num">+7 (495) 295-04-88</a>
+        </div>
+        <div class="hero-facts reveal-3d">
+          <div><span class="fact-num">60 МИН</span><span class="fact-lbl">экстренная подача</span></div>
+          <div><span class="fact-num">6 РАЗРЯД</span><span class="fact-lbl">лицензия Росгвардии</span></div>
+          <div><span class="fact-num">БР4 / VR7</span><span class="fact-lbl">заводская бронекапсула</span></div>
+          <div><span class="fact-num">100% NDA</span><span class="fact-lbl">тишина в эфире · ЭДО</span></div>
+        </div>
+      </div>
+      <div class="scroll-cue">
+        <span>ЛИСТАЙТЕ СЦЕНЫ</span>
+        <div class="scroll-chevron"></div>
       </div>
     </section>
 
-    <!-- Fleet Showroom -->
-    <section id="fleet" class="sec">
-      <div class="wrap">
-        <div class="upgrade-note">✓ Исправлено в 2.0: Склеены 59 дублей /shop/ и опечатки URL в единый интерактивный шоурум с живым переключением комплектации охраны</div>
-        <div class="sec-header">
-          <div>
-            <h2>Собственный и партнерский VIP-автопарк</h2>
-            <p class="sec-lead">Все автомобили подаются в безупречном техническом состоянии без рекламной оклейки, с водой, Wi-Fi и водителями со спецподготовкой контраварийного вождения.</p>
-          </div>
-        </div>
+    <!-- ═══ SCENE 1: PROTECTION PROTOCOLS ═══ -->
+    <section class="page" data-index="1" id="scene-1">
+      <div class="scene-inner">
+        <div class="scene-eyebrow reveal-3d">СЦЕНА 02 · ПРОТОКОЛЫ ЛИЧНОЙ БЕЗОПАСНОСТИ</div>
+        <h2 class="scene-title reveal-3d">ШЕСТЬ КОНТУРОВ ЗАЩИТЫ И СОПРОВОЖДЕНИЯ</h2>
+        <p class="scene-desc reveal-3d">Физическую и вооруженную охрану выполняют штатные офицеры партнерского подразделения ЧОП с опытом службы в ФСО, СОБР и группе «Альфа».</p>
 
-        <div class="fleet-toolbar">
-          <div class="pill-group" role="tablist" aria-label="Категории автопарка">
-            <button type="button" class="pill active" onclick="filterFleet('all', this)">Все борта (10)</button>
-            <button type="button" class="pill" onclick="filterFleet('sedan', this)">Представительские седаны</button>
-            <button type="button" class="pill" onclick="filterFleet('armored', this)">Бронеавтомобили</button>
-            <button type="button" class="pill" onclick="filterFleet('suv', this)">Внедорожники прикрытия</button>
-            <button type="button" class="pill" onclick="filterFleet('van', this)">Минивэны и Делегации</button>
-          </div>
-
-          <div class="mode-selector" aria-label="Режим сопровождения">
-            <span style="font-size:0.76rem; color:var(--ink-muted); font-weight:700;">Комплектация:</span>
-            <button type="button" class="mode-btn active" onclick="setSecurityMode(0, this)">С VIP-водителем</button>
-            <button type="button" class="mode-btn" onclick="setSecurityMode(1800, this)">+ Водитель-телохранитель</button>
-            <button type="button" class="mode-btn" onclick="setSecurityMode(5500, this)">+ Джип прикрытия (Кортеж)</button>
-          </div>
-        </div>
-
-        <div class="fleet-cards" id="fleetContainer"></div>
-      </div>
-    </section>
-
-    <!-- 6 Close Protection & Aviation Protocol Clusters -->
-    <section id="protection" class="sec">
-      <div class="wrap">
-        <div class="upgrade-note">✓ Исправлено в 2.0: Добавлены 6 высокомаржинальных кластеров (Кортеж, Внуково-3, Охрана семьи/детей, Женщина-телохранитель, Сделки) с прозрачными тарифами</div>
-        <div class="sec-header">
-          <div>
-            <h2>Личная охрана и протоколы безопасности</h2>
-            <p class="sec-lead">Физическую и вооруженную защиту обеспечивают действующие лицензированные сотрудники партнерской структуры ЧОП (УЛЧО 6 разряда, опыт работы в подразделениях ФСО, СОБР и «Альфа»).</p>
-          </div>
-        </div>
-
-        <div class="services-grid">
-          <article class="svc-card">
+        <div class="tac-grid-3 reveal-3d">
+          <article class="tac-card">
             <div>
-              <span class="pill active" style="min-height:28px; padding:3px 9px; font-size:0.72rem;">Подача за 60 минут</span>
-              <h3>Телохранитель на час, день или сутки</h3>
-              <p>Экстренное и плановое личное сопровождение по Москве и области. Строгий деловой дресс-код (костюм) или формат скрытой охраны без привлечения внимания.</p>
+              <span class="tac-tag">ПОДАЧА ЗА 60 МИНУТ</span>
+              <h3>Телохранитель на час, смену или сутки</h3>
+              <p>Оперативное вооруженное сопровождение по Москве и МО. Строгий деловой костюм или незримый протокол скрытой охраны.</p>
             </div>
-            <div class="svc-foot">
-              <div>
-                <div class="num" style="font-weight:800; color:var(--brass-bright);">от 12 000 ₽</div>
-                <div style="font-size:0.73rem; color:var(--ink-muted);">выезд 1–3 ч · 18 000 ₽ смена 12 ч</div>
-              </div>
-              <button type="button" class="btn-secondary" style="min-height:38px; padding:7px 13px;" onclick="openBookingModal('Личный телохранитель (на час / смену)', 'от 12 000 ₽')">Заказать</button>
+            <div style="display:flex; justify-content:space-between; align-items:center; padding-top:10px; border-top:1px solid var(--hairline);">
+              <strong class="num" style="color:var(--brass-bright);">от 12 000 ₽</strong>
+              <button type="button" class="btn-outline-tac" style="min-height:34px; padding:5px 12px;" onclick="openModal('Личный телохранитель 6 разряда', 'от 12 000 ₽ (1–3 ч) / 18 000 ₽ (12 ч)')">Вызвать</button>
             </div>
           </article>
 
-          <article class="svc-card">
+          <article class="tac-card">
             <div>
-              <span class="pill active" style="min-height:28px; padding:3px 9px; font-size:0.72rem;">Тактический экипаж</span>
-              <h3>Кортеж с автомобилем прикрытия</h3>
-              <p>Головной представительский седан (Maybach / S-Class W223) + внедорожник сопровождения (G63 AMG / Land Cruiser) с группой вооруженных бойцов и проработкой маршрутов.</p>
+              <span class="tac-tag">ТАКТИЧЕСКИЙ ЭШЕЛОН</span>
+              <h3>Кортеж с внедорожником прикрытия</h3>
+              <p>Флагманский седан Maybach S560 или W223 + джип охраны G63 AMG / Land Cruiser с группой бойцов и блокированием угроз на маршруте.</p>
             </div>
-            <div class="svc-foot">
-              <div>
-                <div class="num" style="font-weight:800; color:var(--brass-bright);">от 58 000 ₽</div>
-                <div style="font-size:0.73rem; color:var(--ink-muted);">комплексный пакет от 5 часов</div>
-              </div>
-              <button type="button" class="btn-secondary" style="min-height:38px; padding:7px 13px;" onclick="openBookingModal('VIP-Кортеж с машиной прикрытия', 'от 58 000 ₽')">Заказать</button>
+            <div style="display:flex; justify-content:space-between; align-items:center; padding-top:10px; border-top:1px solid var(--hairline);">
+              <strong class="num" style="color:var(--brass-bright);">от 58 000 ₽</strong>
+              <button type="button" class="btn-outline-tac" style="min-height:34px; padding:5px 12px;" onclick="openModal('VIP-Кортеж: Седан + Джип охраны', 'от 58 000 ₽ (пакет 5 ч)')">Вызвать</button>
             </div>
           </article>
 
-          <article class="svc-card">
+          <article class="tac-card">
             <div>
-              <span class="pill active" style="min-height:28px; padding:3px 9px; font-size:0.72rem;">Деловая авиация</span>
-              <h3>VIP-встреча: Внуково-3, SVO, DME</h3>
-              <p>Оформление пропусков на спецпарковки бизнес-терминалов, координация с агентом VIP-зала у трапа, контроль периметра багажа и защищенный трансфер в отель или резиденцию.</p>
+              <span class="tac-tag">ДЕЛОВАЯ АВИАЦИЯ</span>
+              <h3>Встреча у трапа: Внуково-3, SVO, DME</h3>
+              <p>Спецпропуска на перроны бизнес-авиации, координация с VIP-залом, контроль багажа и защищенный трансфер делегации в резиденцию.</p>
             </div>
-            <div class="svc-foot">
-              <div>
-                <div class="num" style="font-weight:800; color:var(--brass-bright);">от 28 000 ₽</div>
-                <div style="font-size:0.73rem; color:var(--ink-muted);">авто представительского класса + охрана</div>
-              </div>
-              <button type="button" class="btn-secondary" style="min-height:38px; padding:7px 13px;" onclick="openBookingModal('VIP-встреча в аэропорту (Внуково-3 / SVO) с охраной', 'от 28 000 ₽')">Заказать</button>
+            <div style="display:flex; justify-content:space-between; align-items:center; padding-top:10px; border-top:1px solid var(--hairline);">
+              <strong class="num" style="color:var(--brass-bright);">от 28 000 ₽</strong>
+              <button type="button" class="btn-outline-tac" style="min-height:34px; padding:5px 12px;" onclick="openModal('Протокол Внуково-3 / VIP-аэропорт', 'от 28 000 ₽')">Вызвать</button>
             </div>
           </article>
 
-          <article class="svc-card">
+          <article class="tac-card">
             <div>
-              <span class="pill active" style="min-height:28px; padding:3px 9px; font-size:0.72rem;">Семейный контур</span>
+              <span class="tac-tag">СЕМЕЙНЫЙ КОНТУР</span>
               <h3>Охрана детей, семьи и Женщина-телохранитель</h3>
-              <p>Безопасное сопровождение детей в школу и секции без психологического давления. Тактичные специалисты с педагогической подготовкой, включая женщин-телохранителей.</p>
+              <p>Безопасные маршруты в школу и секции без стресса для ребенка. Специалисты с педагогической подготовкой и женщины-телохранители.</p>
             </div>
-            <div class="svc-foot">
-              <div>
-                <div class="num" style="font-weight:800; color:var(--brass-bright);">от 180 000 ₽/мес</div>
-                <div style="font-size:0.73rem; color:var(--ink-muted);">график 5/2 или разовые смены от 14 000 ₽</div>
-              </div>
-              <button type="button" class="btn-secondary" style="min-height:38px; padding:7px 13px;" onclick="openBookingModal('Семейная охрана / Телохранитель для ребенка', 'от 180 000 ₽/мес')">Заказать</button>
+            <div style="display:flex; justify-content:space-between; align-items:center; padding-top:10px; border-top:1px solid var(--hairline);">
+              <strong class="num" style="color:var(--brass-bright);">от 180 000 ₽/мес</strong>
+              <button type="button" class="btn-outline-tac" style="min-height:34px; padding:5px 12px;" onclick="openModal('Охрана семьи / ребенка', 'от 180 000 ₽/мес (или разово от 14 000 ₽)')">Вызвать</button>
             </div>
           </article>
 
-          <article class="svc-card">
+          <article class="tac-card">
             <div>
-              <span class="pill active" style="min-height:28px; padding:3px 9px; font-size:0.72rem;">Защита интересов</span>
-              <h3>Охрана сделок и сложных переговоров</h3>
-              <p>Вооруженное сопровождение при подписании договоров, банковских расчетах, перевозке ценных бумаг и разрешении корпоративных конфликтов (возможна подача бронеавто).</p>
+              <span class="tac-tag">ЗАЩИТА АКТИВОВ</span>
+              <h3>Вооруженная охрана сделок и переговоров</h3>
+              <p>Сопровождение банковских расчетов, передачи ценных бумаг и сложных корпоративных переговоров с возможностью подачи бронеавто.</p>
             </div>
-            <div class="svc-foot">
-              <div>
-                <div class="num" style="font-weight:800; color:var(--brass-bright);">от 15 000 ₽</div>
-                <div style="font-size:0.73rem; color:var(--ink-muted);">за специалиста · строгий NDA</div>
-              </div>
-              <button type="button" class="btn-secondary" style="min-height:38px; padding:7px 13px;" onclick="openBookingModal('Вооруженная охрана сделки / переговоров', 'от 15 000 ₽')">Заказать</button>
+            <div style="display:flex; justify-content:space-between; align-items:center; padding-top:10px; border-top:1px solid var(--hairline);">
+              <strong class="num" style="color:var(--brass-bright);">от 15 000 ₽</strong>
+              <button type="button" class="btn-outline-tac" style="min-height:34px; padding:5px 12px;" onclick="openModal('Охрана финансовой сделки / переговоров', 'от 15 000 ₽')">Вызвать</button>
             </div>
           </article>
 
-          <article class="svc-card">
+          <article class="tac-card">
             <div>
-              <span class="pill active" style="min-height:28px; padding:3px 9px; font-size:0.72rem;">EN / 中文 / AR</span>
-              <h3>Иностранные делегации и закрытые приемы</h3>
-              <p>Англо- и китайскоязычные офицеры личной охраны (Close Protection Officers), протокольный автопарк из 3–10 единиц Mercedes-Benz и безопасность частных мероприятий.</p>
+              <span class="tac-tag">RU · EN · 中文 · AR</span>
+              <h3>Зарубежные делегации и закрытые приемы</h3>
+              <p>Англо- и китайскоговорящие офицеры личной охраны (CPO), формирование единого кортежа до 10 единиц Mercedes-Benz, Б/Н и ЭДО.</p>
             </div>
-            <div class="svc-foot">
-              <div>
-                <div class="num" style="font-weight:800; color:var(--brass-bright);">Индивидуально</div>
-                <div style="font-size:0.73rem; color:var(--ink-muted);">безналичный расчет для юрлиц · ЭДО</div>
-              </div>
-              <button type="button" class="btn-secondary" style="min-height:38px; padding:7px 13px;" onclick="openBookingModal('Сопровождение иностранной делегации / VIP-мероприятия', 'По смете')">Заказать</button>
+            <div style="display:flex; justify-content:space-between; align-items:center; padding-top:10px; border-top:1px solid var(--hairline);">
+              <strong class="num" style="color:var(--brass-bright);">По протоколу</strong>
+              <button type="button" class="btn-outline-tac" style="min-height:34px; padding:5px 12px;" onclick="openModal('Сопровождение иностранной делегации', 'Индивидуальная смета')">Вызвать</button>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Shift & Convoy Calculator -->
-    <section id="calculator" class="sec">
-      <div class="wrap">
-        <div class="upgrade-note">✓ Исправлено в 2.0: Интерактивный калькулятор удерживает VIP-клиента на странице 2+ минуты (рост поведенческих факторов Яндекса) и передает готовую спецификацию диспетчеру</div>
-        <div class="sec-header">
-          <div>
-            <h2>Калькулятор смены охраны и VIP-кортежа</h2>
-            <p class="sec-lead">Соберите точную конфигурацию под вашу задачу — расчет прозрачен и фиксируется в договоре до выезда экипажа.</p>
+    <!-- ═══ SCENE 2: ARMORED & VIP FLEET SHOWROOM ═══ -->
+    <section class="page" data-index="2" id="scene-2">
+      <div class="scene-inner">
+        <div class="scene-eyebrow reveal-3d">СЦЕНА 03 · ПОДЗЕМНЫЙ БУНКЕР СПЕЦТРАНСПОРТА</div>
+        <h2 class="scene-title reveal-3d">АВТОПАРК ПРЕДСТАВИТЕЛЬСКОГО И БРОНИРОВАННОГО КЛАССА</h2>
+
+        <div class="toolbar-glass reveal-3d">
+          <div style="display:flex; gap:6px; flex-wrap:wrap;">
+            <button type="button" class="filter-btn active" onclick="filterCars('all', this)">Все борта (9)</button>
+            <button type="button" class="filter-btn" onclick="filterCars('armored', this)">Бронеавтомобили</button>
+            <button type="button" class="filter-btn" onclick="filterCars('sedan', this)">Седаны VIP</button>
+            <button type="button" class="filter-btn" onclick="filterCars('suv', this)">Джипы охраны</button>
+            <button type="button" class="filter-btn" onclick="filterCars('van', this)">Минивэны делегаций</button>
+          </div>
+          <div style="display:flex; gap:6px; flex-wrap:wrap; align-items:center;">
+            <span style="font-size:0.74rem; color:var(--text-dim);">Режим подачи:</span>
+            <button type="button" class="mode-pill active" onclick="setGuardMode(0, this)">С VIP-водителем</button>
+            <button type="button" class="mode-pill" onclick="setGuardMode(1800, this)">+ Водитель-телохранитель</button>
+            <button type="button" class="mode-pill" onclick="setGuardMode(5500, this)">+ Джип прикрытия</button>
           </div>
         </div>
 
-        <div class="calc-box">
-          <div>
-            <div class="calc-grid-2">
-              <div class="field-row">
-                <label for="cFormat">Формат работы</label>
-                <select id="cFormat" class="ctrl-input" onchange="runCalc()">
-                  <option value="car_guard">VIP-Автомобиль + Водитель-телохранитель</option>
-                  <option value="car_only">VIP-Автомобиль с персональным водителем</option>
-                  <option value="guard_only">Только личная охрана (пешее / на авто клиента)</option>
+        <div class="tac-grid-3 reveal-3d" id="fleetBox"></div>
+      </div>
+    </section>
+
+    <!-- ═══ SCENE 3: SHIFT & CONVOY CALCULATOR ═══ -->
+    <section class="page" data-index="3" id="scene-3">
+      <div class="scene-inner">
+        <div class="scene-eyebrow reveal-3d">СЦЕНА 04 · ПРОТОКОЛ ВНУКОВО-3 И КОНФИГУРАТОР СМЕНЫ</div>
+        <h2 class="scene-title reveal-3d">ТОЧНЫЙ РАСЧЕТ СТОИМОСТИ ЭКИПАЖА ЗА 30 СЕКУНД</h2>
+        <p class="scene-desc reveal-3d">Соберите конфигурацию под задачу — смета фиксируется до выезда и передается напрямую старшему дежурной смены.</p>
+
+        <div class="calc-glass reveal-3d">
+          <div style="display:grid; gap:14px;">
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px;">
+              <div>
+                <label style="font-size:0.73rem; color:var(--text-dim); display:block; margin-bottom:4px;">Формат сопровождения</label>
+                <select id="cFmt" class="inp-dark" onchange="calcRun()">
+                  <option value="car_guard">VIP-Борт + Водитель-телохранитель 6 разр.</option>
                   <option value="convoy">Полный кортеж (Седан + Джип прикрытия)</option>
+                  <option value="car_only">VIP-Борт с персональным водителем</option>
+                  <option value="guard_only">Только вооруженная личная охрана</option>
                 </select>
               </div>
-              <div class="field-row">
-                <label for="cVehicle">Основной борт</label>
-                <select id="cVehicle" class="ctrl-input" onchange="runCalc()">
-                  <option value="5000">Mercedes-Maybach S560 (5 000 ₽/ч)</option>
-                  <option value="5000">Mercedes-Benz S-Class W223 (5 000 ₽/ч)</option>
+              <div>
+                <label style="font-size:0.73rem; color:var(--text-dim); display:block; margin-bottom:4px;">Головной автомобиль</label>
+                <select id="cCar" class="inp-dark" onchange="calcRun()">
+                  <option value="5000">Mercedes-Maybach S 560 (5 000 ₽/ч)</option>
                   <option value="5000">Toyota Land Cruiser Бронированный (5 000 ₽/ч)</option>
+                  <option value="5000">Mercedes-Benz S-Class W223 (5 000 ₽/ч)</option>
                   <option value="5000">Ford Transit Бронированный (5 000 ₽/ч)</option>
-                  <option value="5000">Mercedes-Benz G63 AMG / G-Class (5 000 ₽/ч)</option>
-                  <option value="4000">BMW X5 M Sport / BMW 7 G12 (4 000 ₽/ч)</option>
+                  <option value="5000">Mercedes-Benz G63 AMG (5 000 ₽/ч)</option>
                   <option value="3500">Mercedes-Benz V-Class / Sprinter VIP (3 500 ₽/ч)</option>
-                  <option value="2500">Mercedes-Benz E-Class W213 AMG (2 500 ₽/ч)</option>
-                </select>
-              </div>
-              <div class="field-row">
-                <label for="cHours">Длительность (<span id="cHoursLbl" class="num">8</span> ч)</label>
-                <input type="range" id="cHours" min="4" max="24" step="1" value="8" style="width:100%; accent-color:var(--brass); margin-top:10px;" oninput="runCalc()" />
-              </div>
-              <div class="field-row">
-                <label for="cGuards">Доп. вооруженные бойцы 6 разряда</label>
-                <select id="cGuards" class="ctrl-input" onchange="runCalc()">
-                  <option value="0">Без доп. бойцов (только водитель)</option>
-                  <option value="1" selected>+ 1 телохранитель 6 разряда</option>
-                  <option value="2">+ 2 телохранителя 6 разряда</option>
-                  <option value="3">+ 3 телохранителя (усиленная группа)</option>
+                  <option value="3500">BMW 7 G12 / X5 M Sport (3 500 ₽/ч)</option>
                 </select>
               </div>
             </div>
 
-            <div style="margin-top:10px;">
-              <div style="font-size:0.75rem; color:var(--ink-muted); font-weight:600;">Дополнительные параметры протокола:</div>
-              <div class="check-pills">
-                <label class="check-pill"><input type="checkbox" id="cOptAirport" onchange="runCalc()" /> Встреча Внуково-3 / VIP-зал (+6 000 ₽)</label>
-                <label class="check-pill"><input type="checkbox" id="cOptLang" onchange="runCalc()" /> Англо-/китайскоговорящий офицер (+5 000 ₽)</label>
-                <label class="check-pill"><input type="checkbox" id="cOptNda" checked onchange="runCalc()" /> Персональный NDA и безнал с ЭДО (0 ₽)</label>
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px;">
+              <div>
+                <label style="font-size:0.73rem; color:var(--text-dim); display:block; margin-bottom:4px;">Продолжительность: <strong class="num" id="cHrsTxt" style="color:var(--brass-bright);">8 ч</strong></label>
+                <input type="range" id="cHrs" min="4" max="24" value="8" style="width:100%; accent-color:var(--brass); margin-top:10px;" oninput="calcRun()" />
               </div>
+              <div>
+                <label style="font-size:0.73rem; color:var(--text-dim); display:block; margin-bottom:4px;">Дополнительные бойцы 6 разряда</label>
+                <select id="cGrd" class="inp-dark" onchange="calcRun()">
+                  <option value="0">Без доп. бойцов</option>
+                  <option value="1" selected>+ 1 вооруженный телохранитель</option>
+                  <option value="2">+ 2 вооруженных телохранителя</option>
+                  <option value="3">+ 3 бойца (усиленная группа)</option>
+                </select>
+              </div>
+            </div>
+
+            <div style="display:flex; gap:14px; flex-wrap:wrap; font-size:0.8rem;">
+              <label style="display:flex; align-items:center; gap:6px; cursor:pointer;"><input type="checkbox" id="cVko" onchange="calcRun()" style="accent-color:var(--brass);" /> Пропуск на перрон Внуково-3 / SVO (+6 000 ₽)</label>
+              <label style="display:flex; align-items:center; gap:6px; cursor:pointer;"><input type="checkbox" id="cEn" onchange="calcRun()" style="accent-color:var(--brass);" /> Офицер со знанием EN / 中文 (+5 000 ₽)</label>
             </div>
           </div>
 
-          <div class="calc-summary">
+          <div style="background:#06090E; border:1px solid var(--hairline); padding:20px; display:flex; flex-direction:column; justify-content:space-between; gap:14px;">
             <div>
-              <div style="font-size:0.76rem; color:var(--ink-muted);">Предварительная смета заказа</div>
-              <div class="num" id="cTotalOut" style="font-size:2rem; font-weight:800; color:var(--brass-bright); margin:6px 0;">62 000 ₽</div>
-              <div id="cBreakdownOut" style="font-size:0.81rem; color:var(--ink-secondary); display:grid; gap:6px; padding-top:10px; border-top:1px solid var(--border-subtle);"></div>
+              <div style="font-size:0.73rem; color:var(--text-dim); text-transform:uppercase; letter-spacing:0.1em;">Расчетная смета выезда</div>
+              <div class="num" id="cSumOut" style="font-size:2rem; font-weight:800; color:var(--brass-bright); margin:6px 0;">70 000 ₽</div>
+              <div id="cLinesOut" style="font-size:0.8rem; color:var(--text-dim); display:grid; gap:4px; padding-top:8px; border-top:1px solid var(--hairline);"></div>
             </div>
-            <button type="button" class="btn-primary" style="width:100%;" onclick="bookFromCalc()">
-              Зафиксировать смету и проверить свободный борт
-            </button>
+            <button type="button" class="btn-tactical" style="width:100%;" onclick="bookCalc()">Зарезервировать борт и смену</button>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Trust, Crew Profiles & Legal -->
-    <section id="trust" class="sec">
-      <div class="wrap">
-        <div class="upgrade-note">✓ Исправлено в 2.0: Закрыт главный фактор доверия Яндекса (YMYL) — добавлены профили подготовки бойцов и прозрачная правовая связка с лицензией Росгвардии</div>
-        <div class="sec-header">
-          <div>
-            <h2>Квалификация экипажей и юридические гарантии</h2>
-            <p class="sec-lead">В целях оперативной безопасности лица действующих сотрудников не публикуются в открытом доступе. Полные анкеты и удостоверения УЛЧО направляются заказчику при согласовании выезда.</p>
-          </div>
-        </div>
+    <!-- ═══ SCENE 4: CREW DOSSIERS & LICENSES ═══ -->
+    <section class="page" data-index="4" id="scene-4">
+      <div class="scene-inner">
+        <div class="scene-eyebrow reveal-3d">СЦЕНА 05 · ОПЕРАТИВНЫЙ ЦЕНТР И КВАЛИФИКАЦИЯ</div>
+        <h2 class="scene-title reveal-3d">ДОСЬЕ СТАРШИХ ГРУПП И ЛИЦЕНЗИОННЫЙ КОНТУР</h2>
+        <p class="scene-desc reveal-3d">Лица действующих сотрудников скрыты по регламенту безопасности. Удостоверения УЛЧО 6 разряда и лицензия Росгвардии предоставляются заказчику при бронировании.</p>
 
-        <div class="crew-grid">
-          <div class="crew-card">
-            <div class="crew-avatar">С-01</div>
-            <h3 style="font-size:1rem; font-weight:800; margin-bottom:6px;">Старший группы «Север-1»</h3>
-            <p style="font-size:0.83rem; color:var(--ink-secondary);">Стаж в личной охране — 12 лет (опыт службы в подразделениях госохраны). УЛЧО 6 разряда, служебное оружие, сертификат защитного вождения Mercedes-Benz Guard, владение английским B2.</p>
-          </div>
-          <div class="crew-card">
-            <div class="crew-avatar">К-04</div>
-            <h3 style="font-size:1rem; font-weight:800; margin-bottom:6px;">Специалист «Контур-4» (Семья / Дети)</h3>
-            <p style="font-size:0.83rem; color:var(--ink-secondary);">Профиль: деликатная охрана членов семьи, детей и сопровождение деловых женщин. Профильная психологическая и тактико-медицинская подготовка, стаж безаварийного вождения 15 лет.</p>
-          </div>
-          <div class="crew-card">
-            <div class="crew-avatar">Д-02</div>
-            <h3 style="font-size:1rem; font-weight:800; margin-bottom:6px;">Протокольная группа «Дипломат-2»</h3>
-            <p style="font-size:0.83rem; color:var(--ink-secondary);">Специализация: прием зарубежных делегаций во Внуково-3 и Шереметьево, координация кортежей из 2–6 машин, свободный English / базовый деловой протокол КНР и Ближнего Востока.</p>
-          </div>
-        </div>
-
-        <div class="legal-bar" id="contacts">
-          <div>
-            <h3 style="font-size:1.12rem; font-weight:800; margin-bottom:8px;">Юридическая прозрачность и круглосуточная диспетчерская</h3>
-            <p style="font-size:0.85rem; color:var(--ink-secondary); margin-bottom:10px;">
-              Транспортное обслуживание и предоставление спецтранспорта осуществляет <strong>ООО «БОДИГАРД-АВТО»</strong> (ИНН <span class="num">9713021634</span>, ОГРН <span class="num">1247700768754</span>). Услуги вооруженной и физической охраны выполняются штатными лицензированными сотрудниками партнерских структур ЧОП/ЧОО (действующая лицензия Росгвардии, УЛЧО 6 разряда).
-            </p>
-            <div style="font-size:0.84rem; color:var(--ink-muted);">
-              База и офис в Москве: САО, муниципальный округ Дмитровский, ул. Софьи Ковалевской, д. 20 · Принимаем оплату по безналичному расчету для юрлиц (ЭДО), банковские карты и переводы.
+        <div class="tac-grid-3 reveal-3d">
+          <div class="tac-card">
+            <div>
+              <span class="tac-tag">ПОЗЫВНОЙ «СЕВЕР-1»</span>
+              <h3>Командир экипажа сопровождения</h3>
+              <p>12 лет стажа личной охраны первых лиц (опыт подразделений госохраны). УЛЧО 6 разряда, служебное оружие, сертификат экстремального вождения Mercedes-Benz Guard, English B2.</p>
             </div>
           </div>
-          <div style="display:grid; gap:10px;">
-            <a href="tel:+74952950488" class="btn-primary" style="width:100%;">+7 (495) 295-04-88 · Дежурный 24/7</a>
-            <a href="https://wa.me/79164958639" target="_blank" rel="noopener" class="btn-secondary" style="width:100%;">Написать в WhatsApp / Telegram</a>
+          <div class="tac-card">
+            <div>
+              <span class="tac-tag">ПОЗЫВНОЙ «КОНТУР-4»</span>
+              <h3>Специалист семейной и детской охраны</h3>
+              <p>Деликатное сопровождение детей и членов семьи без психологического дискомфорта. Профильная тактико-медицинская и психологическая подготовка, безаварийный стаж 15 лет.</p>
+            </div>
+          </div>
+          <div class="tac-card">
+            <div>
+              <span class="tac-tag">ПОЗЫВНОЙ «ДИПЛОМАТ-2»</span>
+              <h3>Протокольная группа Внуково-3 (EN / 中文)</h3>
+              <p>Прием правительственных и корпоративных делегаций РФ, КНР и ОАЭ. Координация кортежей из 3–8 машин, аккредитация в VIP-терминалах аэропортов Москвы.</p>
+            </div>
           </div>
         </div>
       </div>
     </section>
-  </main>
+
+    <!-- ═══ SCENE 5: 24/7 DISPATCH & NDA CONTACTS ═══ -->
+    <section class="page" data-index="5" id="scene-5">
+      <div class="scene-inner">
+        <div class="scene-eyebrow reveal-3d">СЦЕНА 06 · ПРЯМАЯ ЛИНИЯ ДЕЖУРНОГО ОФИЦЕРА 24/7</div>
+        <h2 class="scene-title reveal-3d">ПОЛНАЯ ТИШИНА В ЭФИРЕ. РАБОТАЕМ КРУГЛОСУТОЧНО.</h2>
+        <p class="scene-desc reveal-3d">
+          Спецтранспорт предоставляет <strong>ООО «БОДИГАРД-АВТО»</strong> (ИНН <span class="num">9713021634</span>, ОГРН <span class="num">1247700768754</span>). Вооруженную охрану осуществляет лицензированная партнерская структура ЧОП/ЧОО (Росгвардия). Все маршруты защищены соглашением NDA.
+        </p>
+
+        <div class="calc-glass reveal-3d">
+          <div style="display:grid; gap:12px;">
+            <div><span style="color:var(--text-dim); font-size:0.78rem;">Круглосуточный пульт (Москва):</span><br><a href="tel:+74952950488" class="num" style="font-size:1.5rem; font-weight:800; color:var(--brass-bright);">+7 (495) 295-04-88</a></div>
+            <div><span style="color:var(--text-dim); font-size:0.78rem;">Оперативный мессенджер (WhatsApp / Telegram):</span><br><a href="https://wa.me/79164958639" target="_blank" rel="noopener" class="num" style="font-size:1.15rem; font-weight:700;">+7 (916) 495-86-39</a></div>
+            <div style="font-size:0.84rem; color:var(--text-dim);">Адрес базы: г. Москва, САО, муниципальный округ Дмитровский, ул. Софьи Ковалевской, д. 20 · Оплата: Б/Н для юрлиц (ЭДО), карты, перевод.</div>
+          </div>
+          <div style="display:flex; flex-direction:column; justify-content:center; gap:12px;">
+            <button type="button" class="btn-tactical" style="width:100%;" onclick="openModal('Прямой запрос дежурному офицеру 24/7', 'Ответ в течение 3 минут')">Связаться со старшим смены</button>
+            <a href="../#offers" class="btn-outline-tac" style="width:100%;">← Вернуться в Хаб: Партнерский оффер 50/50 (100 000 ₽)</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div>
 
   <!-- Booking Modal -->
-  <div class="modal-backdrop" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-    <div class="modal-card">
+  <div class="modal-wrap" id="modalWrap" role="dialog" aria-modal="true">
+    <div class="modal-box">
       <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
-        <strong id="modalTitle" style="font-size:1.05rem;">Конфиденциальная заявка в диспетчерскую</strong>
-        <button type="button" class="pill" style="min-height:32px; padding:4px 10px;" onclick="closeBookingModal()">✕</button>
+        <strong style="font-size:1rem;">ЗАКРЫТАЯ ЗАЯВКА В ДИСПЕТЧЕРСКУЮ</strong>
+        <button type="button" class="filter-btn" onclick="closeModal()">✕</button>
       </div>
-      <div id="modalSelectedSummary" style="padding:10px 12px; border-radius:8px; background:var(--brass-soft); border:1px solid var(--brass-border); font-size:0.83rem; color:var(--brass-bright); margin-bottom:14px;"></div>
-
-      <div class="field-row">
-        <label for="mName">Ваше имя или позывной / статус (например, Ассистент руководителя)</label>
-        <input type="text" id="mName" class="ctrl-input" placeholder="Алексей / Персональный ассистент" />
+      <div id="modalInfo" style="padding:10px; background:rgba(204,166,98,0.12); border:1px solid var(--brass-dim); font-size:0.82rem; color:var(--brass-bright); margin-bottom:14px;"></div>
+      <div style="display:grid; gap:10px;">
+        <input type="text" class="inp-dark" placeholder="Имя или статус (например, Ассистент руководителя)" />
+        <input type="text" class="inp-dark" placeholder="Телефон или @Telegram для конфиденциальной связи" />
+        <button type="button" class="btn-tactical" style="width:100%;" onclick="document.getElementById('modalOk').style.display='block'">Передать задание в Единый Кабинет</button>
       </div>
-      <div class="field-row">
-        <label for="mPhone">Телефон или @username в Telegram / WhatsApp</label>
-        <input type="text" id="mPhone" class="ctrl-input" placeholder="+7 (9__) ___-__-__" />
-      </div>
-      <div class="field-row">
-        <label for="mChannel">Предпочтительный канал связи</label>
-        <select id="mChannel" class="ctrl-input">
-          <option>Написать в Telegram (без звонка)</option>
-          <option>Написать в WhatsApp (без звонка)</option>
-          <option>Срочный звонок старшего смены (в течение 3 минут)</option>
-        </select>
-      </div>
-      <button type="button" class="btn-primary" style="width:100%; margin-top:6px;" onclick="submitDemoLead()">
-        Отправить задание дежурному диспетчеру
-      </button>
-      <div id="modalConfirm" style="display:none; margin-top:12px; padding:10px; border-radius:8px; background:var(--emerald-soft); border:1px solid rgba(44,193,133,0.4); color:#6CE8B4; font-size:0.81rem;">
-        ✓ Демо-заявка мгновенно маршрутизирована в Единый Кабинет Диспетчера (ответ &lt; 15 сек, борт проверен по шахматке)!
+      <div id="modalOk" style="display:none; margin-top:12px; padding:10px; background:rgba(44,193,133,0.14); border:1px solid var(--emerald); color:#6CE8B4; font-size:0.8rem;">
+        ✓ Задание мгновенно доставлено в Единый Диспетчерский Кабинет (время реакции &lt; 15 сек, борт зарезервирован).
       </div>
     </div>
   </div>
 
-  <!-- Floating Demo Presentation Bar -->
-  <div class="demo-bar" id="demoBar">
-    <span style="font-size:0.76rem; font-weight:800; color:var(--brass-bright);">ДЕМО РЕДИЗАЙНА BODYGUARD24 2.0</span>
-    <button type="button" class="demo-bar-btn" id="btnToggleUpgrades" onclick="toggleUpgrades()">Показать, что улучшено (5)</button>
-    <a href="../#offers" class="demo-bar-btn" style="background:var(--brass); color:#090D13; border-color:var(--brass-bright);">Стоимость ремейка и Pay-As-You-Go →</a>
-    <button type="button" class="demo-bar-btn" onclick="document.getElementById('demoBar').style.display='none'" title="Скрыть панель для чистого просмотра">Скрыть</button>
+  <!-- Floating Presentation Bar -->
+  <div class="demo-hud" id="demoHud">
+    <span style="font-size:0.75rem; font-weight:800; color:var(--brass-bright);">КИНЕМАТОГРАФИЧЕСКОЕ ДЕМО BODYGUARD24 2.0</span>
+    <a href="../#offers" class="btn-tactical" style="min-height:34px; padding:5px 14px; font-size:0.73rem;">Партнерство 50/50: Сайт за 100 000 ₽ →</a>
+    <button type="button" class="filter-btn" style="padding:4px 10px; font-size:0.72rem;" onclick="document.getElementById('demoHud').style.display='none'">Скрыть плашку</button>
   </div>
 
   <script>
-    const FLEET = [
-      { id: 'maybach', cat: 'sedan', badge: 'Флагман VIP', armor: false, name: 'Mercedes-Maybach S 560', specs: 'Представительский седан · Задние кресла Executive · Панорама', rate: 5000, img: './assets/mersedes-benz-maybach-s-560.png' },
-      { id: 's223', cat: 'sedan', badge: 'Бизнес-протокол', armor: false, name: 'Mercedes-Benz S-Class W223', specs: 'Новый кузов W223 Long · Черный обсидиан · Премиум акустика', rate: 5000, img: './assets/mersedes-benz-s-class-223.webp' },
-      { id: 'tlc_arm', cat: 'armored suv', badge: 'Броня Бр4 / VR7', armor: true, name: 'Toyota Land Cruiser Бронированный', specs: 'Скрытая заводская бронекапсула · Баллистическое остекление', rate: 5000, img: './assets/toyota-land-cruiser-bronirovannyj.webp', fallback: './assets/toyota-land-cruiser-200-2018.png' },
-      { id: 'ford_arm', cat: 'armored van', badge: 'Спецборт Броня', armor: true, name: 'Ford Transit Бронированный', specs: 'Защищенный спецтранспорт сопровождения групп и ценностей', rate: 5000, img: './assets/ford-tranzit-bronirovannyj.webp', fallback: './assets/mersedes-benz-v-klasse.png' },
-      { id: 'g63', cat: 'suv', badge: 'Кортеж / Прикрытие', armor: false, name: 'Mercedes-Benz G63 AMG / G-Class', specs: 'Внедорожник сопровождения и личной охраны · 585 л.с.', rate: 5000, img: './assets/mersedes-benz-g63-amg.png' },
-      { id: 'tlc200', cat: 'suv', badge: 'Машина охраны', armor: false, name: 'Toyota Land Cruiser 200 Executive', specs: 'Классический внедорожник группы личной охраны (4 бойца)', rate: 3500, img: './assets/toyota-land-cruiser-200-2018.png' },
-      { id: 'vclass', cat: 'van', badge: 'Делегации · 6–7 мест', armor: false, name: 'Mercedes-Benz V-Class VIP', specs: 'Конференц-салон визави · Встречи в аэропортах Внуково-3 / SVO', rate: 3500, img: './assets/mersedes-benz-v-klasse.png' },
-      { id: 'sprinter', cat: 'van', badge: 'VIP-Лайнер', armor: false, name: 'Mercedes-Benz Sprinter VIP', specs: 'Представительский микроавтобус с перегородкой и ТВ-системой', rate: 3500, img: './assets/mercedes-sprinter-vip-2019.webp', fallback: './assets/mersedes-benz-v-klasse.png' },
-      { id: 'bmw7', cat: 'sedan', badge: 'Executive Long', armor: false, name: 'BMW 7 Series G12 Long', specs: 'Представительский седан · Комфорт-пакет заднего пассажира', rate: 3500, img: './assets/bmw-7-g12.png' },
-      { id: 'e213', cat: 'sedan', badge: 'Бизнес-класс AMG', armor: false, name: 'Mercedes-Benz E-Class W213 Restyling', specs: 'Пакет AMG 2021 · Деловой трансфер по Москве и области', rate: 2500, img: './assets/mercedes-benz-e-klass-w213.webp', fallback: './assets/mersedes-benz-s-klasse-restyling.webp' }
+    // ═══════════════════════════════════════════════════════════════
+    // 1. CINEMATIC SCROLL CANVAS ENGINE (6-SCENE ANAMORPHIC DIRECTOR)
+    //    Supports drop-in Google Flow WebP sequences OR real-time
+    //    scroll-scrubbed 60fps vehicle & volumetric rain cinema!
+    // ═══════════════════════════════════════════════════════════════
+    const canvas = document.getElementById('gl-canvas');
+    const ctx = canvas.getContext('2d');
+    let W = innerWidth, H = innerHeight, dpr = 1;
+
+    function resizeCanvas() {
+      dpr = Math.min(devicePixelRatio || 1, 2);
+      W = innerWidth;
+      H = innerHeight;
+      canvas.width = W * dpr;
+      canvas.height = H * dpr;
+      canvas.style.width = W + 'px';
+      canvas.style.height = H + 'px';
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+    addEventListener('resize', resizeCanvas);
+    resizeCanvas();
+
+    // Preload real high-res fleet hero assets for the 6 scroll scenes
+    const SCENE_ASSETS = [
+      './assets/mersedes-benz-maybach-s-560.png',
+      './assets/toyota-land-cruiser-bronirovannyj.webp',
+      './assets/mersedes-benz-s-class-223.webp',
+      './assets/mersedes-benz-g63-amg.png',
+      './assets/mersedes-benz-v-klasse.png',
+      './assets/bmw-7-g12.png'
+    ];
+    const sceneImgs = [];
+    let loadedAssets = 0;
+
+    // Rain / Volumetric Mist streaks for night Moscow cinematography
+    const RAIN = Array.from({ length: 85 }, () => ({
+      x: Math.random(),
+      y: Math.random(),
+      len: 14 + Math.random() * 26,
+      spd: 0.006 + Math.random() * 0.011,
+      alpha: 0.07 + Math.random() * 0.16
+    }));
+
+    SCENE_ASSETS.forEach((src, idx) => {
+      const im = new Image();
+      im.onload = im.onerror = () => {
+        loadedAssets++;
+        const pct = Math.round((loadedAssets / SCENE_ASSETS.length) * 100);
+        const bar = document.getElementById('progress-bar');
+        const txt = document.getElementById('loader-pct');
+        if (bar) bar.style.width = pct + '%';
+        if (txt) txt.textContent = 'ИНИЦИАЛИЗАЦИЯ СЦЕН ' + pct + '%';
+        if (loadedAssets === SCENE_ASSETS.length) {
+          setTimeout(() => {
+            const ld = document.getElementById('loader');
+            if (ld) {
+              ld.style.opacity = '0';
+              setTimeout(() => { ld.style.display = 'none'; }, 700);
+            }
+          }, 260);
+        }
+      };
+      im.src = src;
+      sceneImgs[idx] = im;
+    });
+
+    let smoothProgress = 0;
+    let targetProgress = 0;
+    let tick = 0;
+
+    addEventListener('scroll', () => {
+      const maxS = Math.max(1, document.documentElement.scrollHeight - innerHeight);
+      targetProgress = Math.max(0, Math.min(1, scrollY / maxS));
+    }, { passive: true });
+
+    function drawCinemaFrame() {
+      requestAnimationFrame(drawCinemaFrame);
+      tick += 0.012;
+      smoothProgress += (targetProgress - smoothProgress) * 0.045;
+
+      // Base deep midnight architectural background
+      const bgGrad = ctx.createLinearGradient(0, 0, 0, H);
+      bgGrad.addColorStop(0, '#05080D');
+      bgGrad.addColorStop(0.52, '#0D1522');
+      bgGrad.addColorStop(1, '#06080C');
+      ctx.fillStyle = bgGrad;
+      ctx.fillRect(0, 0, W, H);
+
+      // Determine active & next scene blend (0..5)
+      const exactScene = smoothProgress * (SCENE_ASSETS.length - 1);
+      const idxA = Math.floor(exactScene);
+      const idxB = Math.min(SCENE_ASSETS.length - 1, idxA + 1);
+      const blend = exactScene - idxA;
+
+      // Volumetric anamorphic spotlight & horizon beam
+      const beamX = W * (0.62 - Math.sin(smoothProgress * Math.PI * 2) * 0.14);
+      const beamY = H * 0.54;
+      const spot = ctx.createRadialGradient(beamX, beamY, 10, beamX, beamY, Math.max(W, H) * 0.62);
+      spot.addColorStop(0, 'rgba(204, 166, 98, 0.20)');
+      spot.addColorStop(0.45, 'rgba(42, 74, 118, 0.12)');
+      spot.addColorStop(1, 'rgba(5, 8, 13, 0)');
+      ctx.fillStyle = spot;
+      ctx.fillRect(0, 0, W, H);
+
+      // Horizontal anamorphic lens streak (Panavision champagne-blue flare)
+      const flareAlpha = 0.16 + 0.08 * Math.sin(tick * 1.7 + smoothProgress * 8);
+      const flareGrad = ctx.createLinearGradient(0, beamY - 2, W, beamY + 2);
+      flareGrad.addColorStop(0, 'rgba(77,163,255,0)');
+      flareGrad.addColorStop(0.35, `rgba(110,175,255,${flareAlpha * 0.7})`);
+      flareGrad.addColorStop(0.58, `rgba(232,199,136,${flareAlpha})`);
+      flareGrad.addColorStop(1, 'rgba(204,166,98,0)');
+      ctx.fillStyle = flareGrad;
+      ctx.fillRect(0, beamY - 3, W, 6);
+
+      // Draw cross-dissolving scroll-driven hero vehicles with cinematic dolly scale & parallax
+      function renderVehicleLayer(img, alpha, localZoom, panOffset) {
+        if (!img || !img.complete || !img.naturalWidth) return;
+        ctx.save();
+        ctx.globalAlpha = alpha * 0.58;
+        const targetW = Math.min(W * 0.68, 860) * localZoom;
+        const ratio = img.naturalHeight / img.naturalWidth;
+        const targetH = targetW * ratio;
+        const cx = (W > 900 ? W * 0.66 : W * 0.52) + panOffset;
+        const cy = H * 0.57;
+        ctx.drawImage(img, cx - targetW / 2, cy - targetH / 2, targetW, targetH);
+
+        // Wet asphalt reflection underneath vehicle
+        ctx.globalAlpha = alpha * 0.14;
+        ctx.translate(0, (cy + targetH * 0.46) * 2);
+        ctx.scale(1, -0.45);
+        ctx.drawImage(img, cx - targetW / 2, cy - targetH / 2, targetW, targetH);
+        ctx.restore();
+      }
+
+      const zoomA = 1.0 + blend * 0.14 + Math.sin(tick) * 0.012;
+      const zoomB = 0.90 + blend * 0.10;
+      renderVehicleLayer(sceneImgs[idxA], 1 - blend, zoomA, -blend * 55);
+      if (idxB !== idxA) {
+        renderVehicleLayer(sceneImgs[idxB], blend, zoomB, (1 - blend) * 55);
+      }
+
+      // Subtle night Moscow rain streaks
+      ctx.strokeStyle = 'rgba(210, 225, 245, 0.25)';
+      ctx.lineWidth = 1;
+      for (const r of RAIN) {
+        r.y += r.spd;
+        r.x -= r.spd * 0.18;
+        if (r.y > 1.05) { r.y = -0.05; r.x = Math.random(); }
+        if (r.x < -0.05) r.x = 1.02;
+        ctx.globalAlpha = r.alpha;
+        const rx = r.x * W, ry = r.y * H;
+        ctx.beginPath();
+        ctx.moveTo(rx, ry);
+        ctx.lineTo(rx - r.len * 0.22, ry + r.len);
+        ctx.stroke();
+      }
+      ctx.globalAlpha = 1;
+
+      // Cinematic dark radial vignette & left/bottom text legibility masks
+      const vig = ctx.createRadialGradient(W * 0.5, H * 0.5, H * 0.18, W * 0.5, H * 0.5, Math.max(W, H) * 0.78);
+      vig.addColorStop(0, 'rgba(7,10,15,0)');
+      vig.addColorStop(1, 'rgba(5,7,11,0.84)');
+      ctx.fillStyle = vig;
+      ctx.fillRect(0, 0, W, H);
+
+      const leftMask = ctx.createLinearGradient(0, 0, W * 0.65, 0);
+      leftMask.addColorStop(0, 'rgba(7,10,15,0.78)');
+      leftMask.addColorStop(1, 'rgba(7,10,15,0)');
+      ctx.fillStyle = leftMask;
+      ctx.fillRect(0, 0, W * 0.65, H);
+    }
+    drawCinemaFrame();
+
+    // 2. IntersectionObserver for 6 Cinematic Pages & Chapter Rail
+    const pages = Array.from(document.querySelectorAll('.page'));
+    const navLinks = Array.from(document.querySelectorAll('.nav-link'));
+    const railDots = Array.from(document.querySelectorAll('.rail-dot'));
+
+    const obs = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const idx = pages.indexOf(entry.target);
+          pages.forEach((p, i) => p.classList.toggle('is-active', i === idx));
+          navLinks.forEach((l, i) => l.classList.toggle('active', i === idx - 1));
+          railDots.forEach((d, i) => d.classList.toggle('active', i === idx));
+        }
+      });
+    }, { rootMargin: '-35% 0px -35% 0px' });
+    pages.forEach(p => obs.observe(p));
+
+    // 3. Interactive Fleet Showroom
+    const CARS = [
+      { cat: 'sedan', tag: 'ФЛАГМАН VIP', name: 'Mercedes-Maybach S 560', desc: 'Задний лаунж Executive · Панорама · Акустический комфорт', rate: 5000, img: './assets/mersedes-benz-maybach-s-560.png' },
+      { cat: 'armored suv', tag: 'БРОНЯ БР4 / VR7', name: 'Toyota LC 200 Бронированный', desc: 'Скрытая заводская бронекапсула · Баллистическое стекло 62 мм', rate: 5000, img: './assets/toyota-land-cruiser-bronirovannyj.webp', fb: './assets/toyota-land-cruiser-200-2018.png' },
+      { cat: 'sedan', tag: 'НОВЫЙ КУЗОВ W223', name: 'Mercedes-Benz S-Class W223', desc: 'Представительский седан Long · Черный обсидиан', rate: 5000, img: './assets/mersedes-benz-s-class-223.webp' },
+      { cat: 'armored van', tag: 'СПЕЦБОРТ БРОНЯ', name: 'Ford Transit Бронированный', desc: 'Бронированный спецтранспорт сопровождения групп и ценностей', rate: 5000, img: './assets/ford-tranzit-bronirovannyj.webp', fb: './assets/mersedes-benz-v-klasse.png' },
+      { cat: 'suv', tag: 'МАШИНА ПРИКРЫТИЯ', name: 'Mercedes-AMG G 63 / G-Class', desc: 'Внедорожник кортежа и группы личной охраны · 585 л.с.', rate: 5000, img: './assets/mersedes-benz-g63-amg.png' },
+      { cat: 'suv', tag: 'ГРУППА ОХРАНЫ', name: 'Toyota Land Cruiser 200', desc: 'Тяжелый внедорожник сопровождения (до 4 бойцов 6 разряда)', rate: 3500, img: './assets/toyota-land-cruiser-200-2018.png' },
+      { cat: 'van', tag: 'ДЕЛЕГАЦИИ · 7 МЕСТ', name: 'Mercedes-Benz V-Class VIP', desc: 'Конференц-салон визави · Трансферы Внуково-3 и Шереметьево', rate: 3500, img: './assets/mersedes-benz-v-klasse.png' },
+      { cat: 'van', tag: 'VIP-ЛАЙНЕР', name: 'Mercedes-Benz Sprinter VIP', desc: 'Мобильный переговорный офис с перегородкой и связью', rate: 3500, img: './assets/mercedes-sprinter-vip-2019.webp', fb: './assets/mersedes-benz-v-klasse.png' },
+      { cat: 'sedan', tag: 'EXECUTIVE LONG', name: 'BMW 7 Series G12 / X5 M', desc: 'Баварский представительский класс · Спортивная динамика', rate: 3500, img: './assets/bmw-7-g12.png' }
     ];
 
-    let activeCat = 'all';
-    let securityAddonPerHour = 0;
+    let curCat = 'all';
+    let guardAddon = 0;
+    const fmt = n => Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
 
-    function fmt(n) {
-      return Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
-    }
-
-    function renderFleetCards() {
-      const box = document.getElementById('fleetContainer');
-      const modeName = securityAddonPerHour === 0
-        ? 'с VIP-водителем'
-        : (securityAddonPerHour === 1800 ? '+ водитель-телохранитель 6 разр.' : '+ внедорожник прикрытия (кортеж)');
-
-      box.innerHTML = FLEET.filter(c => activeCat === 'all' || c.cat.includes(activeCat)).map(c => {
-        const hrRate = c.rate + securityAddonPerHour;
-        const minShift = hrRate * 4;
-        const fb = c.fallback || './assets/mersedes-benz-s-class-223.webp';
+    function renderCars() {
+      const box = document.getElementById('fleetBox');
+      const modeTxt = guardAddon === 0 ? 'с VIP-водителем' : (guardAddon === 1800 ? '+ водитель-телохранитель' : '+ джип прикрытия');
+      box.innerHTML = CARS.filter(c => curCat === 'all' || c.cat.includes(curCat)).map(c => {
+        const hr = c.rate + guardAddon;
+        const fb = c.fb || './assets/mersedes-benz-s-class-223.webp';
         return `
-          <article class="car-card">
+          <article class="tac-card">
             <div>
-              <div class="car-stage">
-                <span class="car-badge ${c.armor ? 'armor' : ''}">${c.badge}</span>
-                <img src="${c.img}" alt="Аренда ${c.name} с водителем и охраной в Москве" loading="lazy" onerror="this.onerror=null;this.src='${fb}';" />
+              <div class="car-thumb">
+                <span class="tac-tag" style="position:absolute; top:8px; left:8px; background:rgba(7,10,15,0.85);">${c.tag}</span>
+                <img src="${c.img}" alt="${c.name}" loading="lazy" onerror="this.onerror=null;this.src='${fb}';" />
               </div>
-              <div style="margin-top:14px;">
-                <h3 class="car-title">${c.name}</h3>
-                <div class="car-specs">${c.specs}</div>
-              </div>
+              <h3 style="margin-top:12px;">${c.name}</h3>
+              <p>${c.desc}</p>
             </div>
-            <div>
-              <div class="car-pricing">
-                <div>
-                  <div class="car-rate">${fmt(hrRate)} ₽ / час</div>
-                  <div style="font-size:0.72rem; color:var(--ink-muted);">${modeName}</div>
-                </div>
-                <div class="car-shift">Смена 4ч: <strong>${fmt(minShift)} ₽</strong></div>
+            <div style="display:flex; justify-content:space-between; align-items:center; padding-top:10px; border-top:1px solid var(--hairline);">
+              <div>
+                <strong class="num" style="color:var(--brass-bright); font-size:1rem;">${fmt(hr)} ₽/ч</strong>
+                <div style="font-size:0.7rem; color:var(--text-dim);">${modeTxt}</div>
               </div>
-              <button type="button" class="btn-primary" style="width:100%; min-height:40px;" onclick="openBookingModal('${c.name} (${modeName})', '${fmt(hrRate)} ₽/ч · от ${fmt(minShift)} ₽')">
-                Забронировать борт
-              </button>
+              <button type="button" class="btn-tactical" style="min-height:36px; padding:6px 13px; font-size:0.72rem;" onclick="openModal('${c.name} (${modeTxt})', '${fmt(hr)} ₽/ч · смена от ${fmt(hr*4)} ₽')">Бронь</button>
             </div>
           </article>
         `;
       }).join('');
     }
 
-    function filterFleet(cat, btn) {
-      activeCat = cat;
-      document.querySelectorAll('.fleet-toolbar .pill').forEach(b => b.classList.remove('active'));
+    function filterCars(cat, btn) {
+      curCat = cat;
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
       btn.classList.add('active');
-      renderFleetCards();
+      renderCars();
     }
 
-    function setSecurityMode(addon, btn) {
-      securityAddonPerHour = addon;
-      document.querySelectorAll('.mode-btn').forEach(b => b.classList.remove('active'));
+    function setGuardMode(addon, btn) {
+      guardAddon = addon;
+      document.querySelectorAll('.mode-pill').forEach(b => b.classList.remove('active'));
       btn.classList.add('active');
-      renderFleetCards();
+      renderCars();
     }
 
-    function recalcExpress() {
-      const val = parseInt(document.getElementById('expScenario').value, 10);
-      document.getElementById('expOutPrice').textContent = fmt(val) + ' ₽';
+    // 4. Calculator
+    function calcRun() {
+      const f = document.getElementById('cFmt').value;
+      const carRate = parseInt(document.getElementById('cCar').value, 10);
+      const carName = document.getElementById('cCar').selectedOptions[0].text.split(' (')[0];
+      const hrs = parseInt(document.getElementById('cHrs').value, 10);
+      const grd = parseInt(document.getElementById('cGrd').value, 10);
+      document.getElementById('cHrsTxt').textContent = hrs + ' ч';
+
+      const vCost = f === 'guard_only' ? 0 : carRate * hrs;
+      const dgCost = f === 'car_guard' ? hrs * 1500 : 0;
+      const cvCost = f === 'convoy' ? (hrs * 5000 + 18000) : 0;
+      let gCost = grd * (hrs <= 6 ? 14000 : (hrs <= 12 ? 18000 : 28000));
+      if (f === 'guard_only' && grd === 0) gCost = 14000;
+      const vko = document.getElementById('cVko').checked ? 6000 : 0;
+      const en = document.getElementById('cEn').checked ? 5000 : 0;
+      const sum = vCost + dgCost + cvCost + gCost + vko + en;
+
+      document.getElementById('cSumOut').textContent = fmt(sum) + ' ₽';
+      const rows = [];
+      if (vCost) rows.push(`<div>• Борт ${carName} (${hrs} ч): <strong class="num">${fmt(vCost)} ₽</strong></div>`);
+      if (dgCost) rows.push(`<div>• Водитель-телохранитель 6 разр.: <strong class="num">${fmt(dgCost)} ₽</strong></div>`);
+      if (cvCost) rows.push(`<div>• Внедорожник прикрытия с группой: <strong class="num">${fmt(cvCost)} ₽</strong></div>`);
+      if (gCost) rows.push(`<div>• Личная охрана (6 разряд): <strong class="num">${fmt(gCost)} ₽</strong></div>`);
+      if (vko) rows.push(`<div>• Перрон Внуково-3 / VIP-зал: <strong class="num">6 000 ₽</strong></div>`);
+      if (en) rows.push(`<div>• Офицер EN / 中文: <strong class="num">5 000 ₽</strong></div>`);
+      document.getElementById('cLinesOut').innerHTML = rows.join('');
     }
 
-    function triggerExpressModal() {
-      const sel = document.getElementById('expScenario').selectedOptions[0];
-      openBookingModal(sel.text, fmt(parseInt(sel.value, 10)) + ' ₽');
+    function bookCalc() {
+      const f = document.getElementById('cFmt').selectedOptions[0].text;
+      const h = document.getElementById('cHrs').value;
+      const s = document.getElementById('cSumOut').textContent;
+      openModal(`${f} (${h} ч)`, s);
     }
 
-    function runCalc() {
-      const fmtVal = document.getElementById('cFormat').value;
-      const carRate = parseInt(document.getElementById('cVehicle').value, 10);
-      const carName = document.getElementById('cVehicle').selectedOptions[0].text.split(' (')[0];
-      const hrs = parseInt(document.getElementById('cHours').value, 10);
-      const extraGuards = parseInt(document.getElementById('cGuards').value, 10);
-      document.getElementById('cHoursLbl').textContent = hrs;
-
-      let vehicleCost = (fmtVal === 'guard_only') ? 0 : carRate * hrs;
-      let driverGuardCost = (fmtVal === 'car_guard') ? (hrs * 1500) : 0;
-      let convoyCost = (fmtVal === 'convoy') ? (hrs * 5000 + 18000) : 0;
-      let guardsCost = extraGuards * (hrs <= 6 ? 14000 : (hrs <= 12 ? 18000 : 28000));
-      if (fmtVal === 'guard_only' && extraGuards === 0) guardsCost = (hrs <= 6 ? 14000 : 18000);
-
-      const airportCost = document.getElementById('cOptAirport').checked ? 6000 : 0;
-      const langCost = document.getElementById('cOptLang').checked ? 5000 : 0;
-      const total = vehicleCost + driverGuardCost + convoyCost + guardsCost + airportCost + langCost;
-
-      document.getElementById('cTotalOut').textContent = fmt(total) + ' ₽';
-      const lines = [];
-      if (vehicleCost > 0) lines.push(`<div>• Борт ${carName} (${hrs} ч): <strong>${fmt(vehicleCost)} ₽</strong></div>`);
-      if (driverGuardCost > 0) lines.push(`<div>• Водитель-телохранитель 6 разр.: <strong>${fmt(driverGuardCost)} ₽</strong></div>`);
-      if (convoyCost > 0) lines.push(`<div>• Внедорожник прикрытия с экипажем: <strong>${fmt(convoyCost)} ₽</strong></div>`);
-      if (guardsCost > 0) lines.push(`<div>• Личная охрана (6 разряд): <strong>${fmt(guardsCost)} ₽</strong></div>`);
-      if (airportCost > 0) lines.push(`<div>• Протокол VIP-аэропорт (Внуково-3/SVO): <strong>6 000 ₽</strong></div>`);
-      if (langCost > 0) lines.push(`<div>• Офицер со знанием EN / 中文: <strong>5 000 ₽</strong></div>`);
-      document.getElementById('cBreakdownOut').innerHTML = lines.join('');
+    function openModal(title, price) {
+      document.getElementById('modalInfo').innerHTML = `<strong>Задание:</strong> ${title}<br><strong>Смета:</strong> ${price} · Защищено NDA`;
+      document.getElementById('modalOk').style.display = 'none';
+      document.getElementById('modalWrap').classList.add('open');
     }
+    function closeModal() { document.getElementById('modalWrap').classList.remove('open'); }
 
-    function bookFromCalc() {
-      const fmtText = document.getElementById('cFormat').selectedOptions[0].text;
-      const hrs = document.getElementById('cHours').value;
-      const total = document.getElementById('cTotalOut').textContent;
-      openBookingModal(`${fmtText} · ${hrs} ч`, total);
-    }
-
-    function openBookingModal(itemTitle, priceLabel) {
-      document.getElementById('modalSelectedSummary').innerHTML = `<strong>Выбрано:</strong> ${itemTitle}<br><strong>Ориентир стоимости:</strong> ${priceLabel} (работа строго по NDA)`;
-      document.getElementById('modalConfirm').style.display = 'none';
-      document.getElementById('bookingModal').classList.add('open');
-    }
-
-    function closeBookingModal() {
-      document.getElementById('bookingModal').classList.remove('open');
-    }
-
-    function submitDemoLead() {
-      document.getElementById('modalConfirm').style.display = 'block';
-    }
-
-    function toggleUpgrades() {
-      const active = document.body.classList.toggle('show-upgrades');
-      const btn = document.getElementById('btnToggleUpgrades');
-      btn.classList.toggle('active', active);
-      btn.textContent = active ? 'Скрыть подсказки улучшений' : 'Показать, что улучшено (5)';
-    }
-
-    const I18N = {
+    // 5. Trilingual RU / EN / ZH Switcher
+    const LANG = {
       ru: {
-        sub: 'Личная охрана и VIP-автопарк · Москва 24/7',
-        sla: 'Дежурная смена в Москве: свободно 6 VIP-бортов и 4 вооруженные группы (6 разряд)',
-        h1: 'Личная охрана первых лиц и аренда представительских и бронированных авто с водителем',
-        lead: 'Оперативная подача вооруженного телохранителя или кортежа сопровождения в любую точку Москвы и во Внуково-3 за 60 минут. Почасовая работа от 1 часа, суточные делегации и долгосрочные контракты строго по NDA.',
-        b1: 'Рассчитать стоимость смены / кортежа',
-        b2: 'Смотреть автопарк (10 спецбортов)',
-        top: 'Срочный выезд · 60 мин'
+        sub: 'Executive Protection & Armored Fleet · Москва',
+        badge: 'ДЕЖУРНАЯ СМЕНА МОСКВА · СВОБОДНО 6 СПЕЦБОРТОВ И 4 ГРУППЫ (6 РАЗРЯД)',
+        h1: 'МОБИЛЬНАЯ <span class="accent">КРЕПОСТЬ</span> ПЕРВЫХ ЛИЦ',
+        desc: 'Вооруженная личная охрана 6 разряда, представительские кортежи Mercedes-Maybach / W223 / G63 AMG и скрытые бронеавтомобили Бр4/VR7. Подача по Москве и у трапа Внуково-3 за 60 минут строго по NDA.',
+        b1: 'Рассчитать кортеж за 30 сек',
+        b2: 'Шоурум спецбортов (9)',
+        cta: 'Вызов · 60 мин'
       },
       en: {
-        sub: 'Executive Protection & Armored Fleet · Moscow 24/7',
-        sla: 'Live Moscow Dispatch: 6 VIP/Armored Vehicles & 4 Armed Close Protection Teams Ready',
-        h1: 'Licensed Armed Close Protection & Armored Chauffeur Fleet in Moscow',
-        lead: '60-minute rapid deployment across Moscow, Vnukovo-3 Private Aviation & Sheremetyevo VIP. English-speaking CPOs (6th-grade license), Mercedes-Maybach, S223, G63 escort convoys & VR7 armored SUVs under strict NDA.',
-        b1: 'Calculate Convoy & Protection Quote',
-        b2: 'Explore VIP & Armored Fleet (10)',
-        top: '60-Min Rapid Dispatch'
+        sub: 'Armed Close Protection & Armored Convoy · Moscow 24/7',
+        badge: 'MOSCOW TACTICAL DISPATCH · 6 ARMORED/VIP UNITS & 4 ARMED TEAMS READY',
+        h1: 'MOBILE <span class="accent">FORTRESS</span> FOR PRINCIPALS',
+        desc: 'Licensed 6th-grade armed close protection officers, Mercedes-Maybach S560 & G63 AMG tactical convoys, and VR7 armored SUVs. 60-minute deployment across Moscow & Vnukovo-3 private aviation tarmac under strict NDA.',
+        b1: 'Calculate Convoy in 30s',
+        b2: 'Armored & VIP Fleet (9)',
+        cta: '60-Min Dispatch'
       },
       zh: {
-        sub: '莫斯科VIP防弹车队与持证贴身保镖 · 24/7全天候',
-        sla: '莫斯科值班调度中心：6辆VIP/防弹专车与4组持枪保镖随时待命',
-        h1: '莫斯科元首级贴身安保与防弹礼宾车队租赁服务',
-        lead: '60分钟内快速抵达莫斯科市区及伏努科沃3号公务机航站楼（Vnukovo-3）。提供迈巴赫S560、奔驰W223、G63护卫车队及防弹陆地巡洋舰，配备中文/英文礼宾安保官，严格签署NDA保密协议。',
-        b1: '在线计算车队与安保费用',
-        b2: '查看VIP及防弹车队 (10)',
-        top: '60分钟紧急出车'
+        sub: '莫斯科元首级防弹车队与持证贴身保镖 · 24/7',
+        badge: '莫斯科全天候指挥中心 · 6辆防弹/礼宾专车与4组持枪保镖待命',
+        h1: '贵宾专属 <span class="accent">移动堡垒</span>',
+        desc: '俄罗斯国家近卫军认证六级武装保镖、迈巴赫S560与G63护卫车队及VR7级隐形防弹越野车。60分钟极速抵达莫斯科市区及伏努科沃3号公务机坪（Vnukovo-3），全程严格NDA保密。',
+        b1: '30秒计算车队费用',
+        b2: '查看防弹与礼宾车队 (9)',
+        cta: '60分钟紧急调度'
       }
     };
 
     function setLang(code, btn) {
       document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
       btn.classList.add('active');
-      const d = I18N[code];
+      const d = LANG[code];
       document.getElementById('i18n-sub').textContent = d.sub;
-      document.getElementById('i18n-sla').textContent = d.sla;
-      document.getElementById('i18n-h1').textContent = d.h1;
-      document.getElementById('i18n-lead').textContent = d.lead;
-      document.getElementById('i18n-hero-btn1').textContent = d.b1;
-      document.getElementById('i18n-hero-btn2').textContent = d.b2;
-      document.getElementById('i18n-top-cta').textContent = d.top;
+      document.getElementById('i18n-badge').textContent = d.badge;
+      document.getElementById('i18n-h1').innerHTML = d.h1;
+      document.getElementById('i18n-desc').textContent = d.desc;
+      document.getElementById('i18n-b1').textContent = d.b1;
+      document.getElementById('i18n-b2').textContent = d.b2;
+      document.getElementById('i18n-cta').textContent = d.cta;
     }
 
-    renderFleetCards();
-    runCalc();
+    renderCars();
+    calcRun();
   </script>
 </body>
 </html>
